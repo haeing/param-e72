@@ -56,9 +56,8 @@ TPCPOS:
   - {runs: "all", file: TPCPOS/TPCPositionCorrectionMap_e72_1}
 FLDMAP:
   - {runs: "all", file: FLDMAP/ShsFieldMap_20210526_Extrapolated_HS0}
-HSFLDCALIB:
-  - {runs: "all", value: "0.94838"}
-HSFLDCALC:
-  - {runs: "all", value: "0.90607"}
-HSFLDHALL:
-  - {runs: "all", value: "0.90"}
+HSFLDHALL:    # HS on/off switch only (analyzer FieldMan: < 0.1 = off, B_TPC = 0 and HS-off TPC resolution; >= 0.1 or
+              # missing = on). The value is not used as a field: the HS field is fixed in the analyzer (FieldMan.hh,
+              # kHall 0.7872, kCalc 0.780, kCalib 0.987 -> 0.996 T in the TPC). HSFLDCALIB / HSFLDCALC are not read.
+  - {runs: "all", value: "1"}
+  - {runs: "2581-2596", value: "0"}   # HS-off runs: FTOF 2581 2585 2587 2589 2590 2592, HTOF calib 2594 2595 2596

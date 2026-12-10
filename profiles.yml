@@ -5,7 +5,3 @@
 genfit:      # GenfitHelixTracking: needs the TPC geometry with the beam line material
   TPCGDML:
     - {runs: "all", file: TPCGDML/hyptpcGeo_e72_735_beamline.gdml}
-
-b0:          # B = 0 straight-track analysis of the HS-off runs (TPCLocalTrack, B = 0 resolution lines)
-  HSFLDHALL:
-    - {runs: "all", value: "0"}
