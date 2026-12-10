@@ -1,0 +1,9 @@
+# Trigger names of the E72 DAQ (HUL trigger, scaler names). Per-run counts and prescale factors: tables/scaler.tsv.
+# definition column: only what is established in the analyses so far; TODO = to be filled from the DAQ/trigger documentation.
+trigger	scaler_raw	scaler_ps	trigger_flag_seg	definition	notes
+TRIG-A	TRIG-A	TRIG-A-PS	16	TODO (physics trigger)	K-beam-only runs 2448, 4323, 4325: the DAQ took only the K-beam trigger in TRIG-A-PS (seg 16)
+TRIG-B	TRIG-B	TRIG-B-PS	17 (assumed)	TODO (physics trigger)	
+TRIG-C	TRIG-C	TRIG-C-PS	18	beam trigger without BAC veto (pion sample, kbeam BAC in-time peak)	PS 800 (22xx-23xx), 200 (from ~2370)
+TRIG-D	TRIG-D	TRIG-D-PS	19	K-beam trigger (TRIG-D raw = K-Beam scaler)	PS 3000 early 2025 Nov, 600 later and in 2026 Apr/Nov; before run 2454 seg 19 is not TRIG-D-PS (use scaler + nearby-period f_K)
+TRIG-E	TRIG-E	TRIG-E-PS		pi-beam (TRIG-E raw = Pi-Beam scaler)	not recorded (PS-E empty)
+TRIG-F	TRIG-F	TRIG-F-PS		K-beam (TRIG-F raw = K-Beam scaler)	not recorded

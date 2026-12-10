@@ -1,0 +1,64 @@
+# Parameter table of E72 (JPARC 2025 Nov, 2026 Apr, 2026 Nov).
+# key: analyzer conf key. Each entry: runs = "all" or "<first>-<last>" (inclusive); file = path under files/
+# (copied final parameter files; "{run:05d}" allowed) or value = literal value. Later entries override earlier ones.
+# Edit this file, then run scripts/make-conf.py. Initial content = the 14 final confs analyzer_e72_calib_<a>_<b>.conf (2026-12-09).
+
+UNPACK:
+  - {runs: "all", file: UNPACK/unpacker.xml}
+DIGIT:
+  - {runs: "all", file: DIGIT/digit_data_e72_20260317.xml}
+CMAP:         # channel maps per beam time (run-range names of the analyzer CMAP directory)
+  - {runs: "1916-3044", file: CMAP/channel_map_e72_run01916_03044.xml}   # 2025 Nov (= former channel_map_e72_2025nov.xml)
+  - {runs: "3642-4112", file: CMAP/channel_map_e72_run03642_04112.xml}   # 2026 Apr (= former channel_map_e72_2026apr.xml)
+  - {runs: "4292-5000", file: CMAP/channel_map_e72_run04292_05000.xml}   # 2026 Nov (= former channel_map_e72_20261127.xml)
+USER:         # per beam time (run ranges of CMAP); all three = former UserParam_e72_tpctracking_0 for now
+  - {runs: "1916-3044", file: USER/UserParam_e72_run01916_03044}   # 2025 Nov
+  - {runs: "3642-4112", file: USER/UserParam_e72_run03642_04112}   # 2026 Apr
+  - {runs: "4292-5000", file: USER/UserParam_e72_run04292_05000}   # 2026 Nov
+HDPRM:        # one file per run (e72-calibration/hodo-param/make-hodo-run-params.py): BHT offsets per run (hodo-btof),
+              # HTOF ADC/TDC per beam time (hodo-htof), BH2/BAC/others from HodoParam_tpchit_test; HS-off runs 2581-2596
+              # have no hodo-btof BHT offsets (tpchit_test BHT rows). Before: HodoParam_tpchit_test for all runs.
+  - {runs: "all", file: "HDPRM/HodoParam_e72_run{run:05d}"}
+HDPHC:        # per beam time (run ranges of CMAP): BHT/BH2 walk HodoPHCParam_bh2walk (hodo-btof) + HTOF walk (hodo-htof). Before: HodoPHCParam_02293
+  - {runs: "1916-3044", file: HDPHC/HodoPHCParam_e72_run01916_03044}   # 2025 Nov
+  - {runs: "3642-4112", file: HDPHC/HodoPHCParam_e72_run03642_04112}   # 2026 Apr
+  - {runs: "4292-5000", file: HDPHC/HodoPHCParam_e72_run04292_05000}   # 2026 Nov
+DCGEO:
+  - {runs: "all", file: DCGEO/DCGeomParam_run03773}
+DCTDC:
+  - {runs: "all", file: DCTDC/DCTdcParam_run03773}
+DCDRFT:
+  - {runs: "all", file: DCDRFT/DCDriftParam_run03773.root}
+TM:
+  - {runs: "all", file: TM/TransferMatrix.param}
+D5:
+  - {runs: "all", file: D5/D5Field_2025Nov_2026Nov}
+D5FLDFACTOR:
+  - {runs: "all", value: "1.02738"}   # p0 = 0.299792458 * |B_D5| * R * D5FLDFACTOR + D5MOMOFFSET (D5FieldMan, R = 2.0408 m); FTOF free fit (runs 2581-2590, w/o 2592): 1.02738 +- 0.02444, use together with D5MOMOFFSET (corr -0.998)
+D5MOMOFFSET:
+  - {runs: "all", value: "-0.01852"}   # [GeV/c] FTOF free fit (w/o 2592): -0.01852 +- 0.01803, use together with D5FLDFACTOR 1.02738
+TPCPRM:
+  - {runs: "2263-2287", file: TPCPRM/TPCParam_e72_run02263_02287}
+  - {runs: "2290-2388", file: TPCPRM/TPCParam_e72_run02290_02388}
+  - {runs: "2408-2441", file: TPCPRM/TPCParam_e72_run02408_02441}
+  - {runs: "2447-2468", file: TPCPRM/TPCParam_e72_run02447_02468}
+  - {runs: "2485-2546", file: TPCPRM/TPCParam_e72_run02485_02546}
+  - {runs: "2580-2596", file: TPCPRM/TPCParam_e72_run02580_02596}
+  - {runs: "2599-2634", file: TPCPRM/TPCParam_e72_run02599_02634}
+  - {runs: "2647-2655", file: TPCPRM/TPCParam_e72_run02647_02655}
+  - {runs: "2680-2806", file: TPCPRM/TPCParam_e72_run02680_02806}
+  - {runs: "3748-3782", file: TPCPRM/TPCParam_e72_run03748_03782}
+  - {runs: "4292-4372", file: TPCPRM/TPCParam_e72_run04292_04372}
+  - {runs: "4381-4403", file: TPCPRM/TPCParam_e72_run04381_04403}
+  - {runs: "4405-4537", file: TPCPRM/TPCParam_e72_run04405_04537}
+  - {runs: "4541-4626", file: TPCPRM/TPCParam_e72_run04541_04626}
+TPCPOS:
+  - {runs: "all", file: TPCPOS/TPCPositionCorrectionMap_e72_1}
+FLDMAP:
+  - {runs: "all", file: FLDMAP/ShsFieldMap_20210526_Extrapolated_HS0}
+HSFLDCALIB:
+  - {runs: "all", value: "0.94838"}
+HSFLDCALC:
+  - {runs: "all", value: "0.90607"}
+HSFLDHALL:
+  - {runs: "all", value: "0.90"}

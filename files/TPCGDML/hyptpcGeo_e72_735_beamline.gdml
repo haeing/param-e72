@@ -1,0 +1,1732 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<gdml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://cern.ch/service-spi/app/releases/GDML/schema/gdml.xsd">
+
+  <define>
+    <position name="HtofScintCornerTessP_v0" unit="mm" x="-17" y="500" z="-1"/>
+    <position name="HtofScintCornerTessP_v1" unit="mm" x="17" y="500" z="-1"/>
+    <position name="HtofScintCornerTessP_v2" unit="mm" x="-17" y="500" z="-5"/>
+    <position name="HtofScintCornerTessP_v3" unit="mm" x="17" y="500" z="-5"/>
+    <position name="HtofScintCornerTessP_v4" unit="mm" x="-34" y="400" z="-5"/>
+    <position name="HtofScintCornerTessP_v5" unit="mm" x="-34" y="400" z="5"/>
+    <position name="HtofScintCornerTessP_v6" unit="mm" x="23.5608342857143" y="466.667" z="-3"/>
+    <position name="HtofScintCornerTessP_v7" unit="mm" x="34" y="400" z="5"/>
+    <position name="HtofScintCornerTessP_v8" unit="mm" x="23.1137828571429" y="466.667" z="-1"/>
+    <position name="HtofScintCornerTessP_v9" unit="mm" x="38.0237542857143" y="400" z="-5"/>
+    <position name="HtofScintCornerTessP_v10" unit="mm" x="30.1216685714286" y="433.333" z="-2.3333"/>
+    <position name="HtofScintCornerTessP_v11" unit="mm" x="29.2274685714286" y="433.333" z="0.3333"/>
+    <position name="HtofScintCornerTessP_v12" unit="mm" x="-17" y="-500" z="-1"/>
+    <position name="HtofScintCornerTessP_v13" unit="mm" x="17" y="-500" z="-5"/>
+    <position name="HtofScintCornerTessP_v14" unit="mm" x="17" y="-500" z="-1"/>
+    <position name="HtofScintCornerTessP_v15" unit="mm" x="-17" y="-500" z="-5"/>
+    <position name="HtofScintCornerTessP_v16" unit="mm" x="38.0237542857143" y="-400" z="-5"/>
+    <position name="HtofScintCornerTessP_v17" unit="mm" x="34" y="-400" z="5"/>
+    <position name="HtofScintCornerTessP_v18" unit="mm" x="29.2274685714286" y="-433.333" z="0.3333"/>
+    <position name="HtofScintCornerTessP_v19" unit="mm" x="30.1216685714286" y="-433.333" z="-2.3333"/>
+    <position name="HtofScintCornerTessP_v20" unit="mm" x="23.5608342857143" y="-466.667" z="-3"/>
+    <position name="HtofScintCornerTessP_v21" unit="mm" x="23.1137828571429" y="-466.667" z="-1"/>
+    <position name="HtofScintCornerTessP_v22" unit="mm" x="-34" y="-400" z="5"/>
+    <position name="HtofScintCornerTessP_v23" unit="mm" x="-34" y="-400" z="-5"/>
+    <position name="HtofScintCornerTessM_v0" unit="mm" x="17" y="500" z="-1"/>
+    <position name="HtofScintCornerTessM_v1" unit="mm" x="17" y="500" z="-5"/>
+    <position name="HtofScintCornerTessM_v2" unit="mm" x="-17" y="500" z="-1"/>
+    <position name="HtofScintCornerTessM_v3" unit="mm" x="-17" y="500" z="-5"/>
+    <position name="HtofScintCornerTessM_v4" unit="mm" x="34" y="400" z="-5"/>
+    <position name="HtofScintCornerTessM_v5" unit="mm" x="34" y="400" z="5"/>
+    <position name="HtofScintCornerTessM_v6" unit="mm" x="-23.5608342857143" y="466.667" z="-3"/>
+    <position name="HtofScintCornerTessM_v7" unit="mm" x="-23.1137828571429" y="466.667" z="-1"/>
+    <position name="HtofScintCornerTessM_v8" unit="mm" x="-34" y="400" z="5"/>
+    <position name="HtofScintCornerTessM_v9" unit="mm" x="-38.0237542857143" y="400" z="-5"/>
+    <position name="HtofScintCornerTessM_v10" unit="mm" x="-30.1216685714286" y="433.333" z="-2.3333"/>
+    <position name="HtofScintCornerTessM_v11" unit="mm" x="-29.2274685714286" y="433.333" z="0.3333"/>
+    <position name="HtofScintCornerTessM_v12" unit="mm" x="17" y="-500" z="-1"/>
+    <position name="HtofScintCornerTessM_v13" unit="mm" x="-17" y="-500" z="-1"/>
+    <position name="HtofScintCornerTessM_v14" unit="mm" x="-17" y="-500" z="-5"/>
+    <position name="HtofScintCornerTessM_v15" unit="mm" x="17" y="-500" z="-5"/>
+    <position name="HtofScintCornerTessM_v16" unit="mm" x="-38.0237542857143" y="-400" z="-5"/>
+    <position name="HtofScintCornerTessM_v17" unit="mm" x="-29.2274685714286" y="-433.333" z="0.3333"/>
+    <position name="HtofScintCornerTessM_v18" unit="mm" x="-34" y="-400" z="5"/>
+    <position name="HtofScintCornerTessM_v19" unit="mm" x="-30.1216685714286" y="-433.333" z="-2.3333"/>
+    <position name="HtofScintCornerTessM_v20" unit="mm" x="-23.5608342857143" y="-466.667" z="-3"/>
+    <position name="HtofScintCornerTessM_v21" unit="mm" x="-23.1137828571429" y="-466.667" z="-1"/>
+    <position name="HtofScintCornerTessM_v22" unit="mm" x="34" y="-400" z="5"/>
+    <position name="HtofScintCornerTessM_v23" unit="mm" x="34" y="-400" z="-5"/>
+  </define>
+
+  <materials>
+    <isotope N="12" Z="6" name="C12">
+      <atom unit="g/mole" value="12"/>
+    </isotope>
+    <isotope N="13" Z="6" name="C13">
+      <atom unit="g/mole" value="13.0034"/>
+    </isotope>
+    <element name="Carbon">
+      <fraction n="0.9893" ref="C12"/>
+      <fraction n="0.0107" ref="C13"/>
+    </element>
+    <isotope N="1" Z="1" name="H1">
+      <atom unit="g/mole" value="1.00782503081372"/>
+    </isotope>
+    <isotope N="2" Z="1" name="H2">
+      <atom unit="g/mole" value="2.01410199966617"/>
+    </isotope>
+    <element name="Hydrogen">
+      <fraction n="0.999885" ref="H1"/>
+      <fraction n="0.000115" ref="H2"/>
+    </element>
+    <material name="EJ232" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="64.6844741120544"/>
+      <D unit="g/cm3" value="1.023"/>
+      <fraction n="0.914710302390285" ref="Carbon"/>
+      <fraction n="0.0852896976097155" ref="Hydrogen"/>
+    </material>
+    <isotope N="14" Z="7" name="N14">
+      <atom unit="g/mole" value="14.0031"/>
+    </isotope>
+    <isotope N="15" Z="7" name="N15">
+      <atom unit="g/mole" value="15.0001"/>
+    </isotope>
+    <element name="Nitrogen">
+      <fraction n="0.99632" ref="N14"/>
+      <fraction n="0.00368" ref="N15"/>
+    </element>
+    <isotope N="16" Z="8" name="O16">
+      <atom unit="g/mole" value="15.9949"/>
+    </isotope>
+    <isotope N="17" Z="8" name="O17">
+      <atom unit="g/mole" value="16.9991"/>
+    </isotope>
+    <isotope N="18" Z="8" name="O18">
+      <atom unit="g/mole" value="17.9992"/>
+    </isotope>
+    <element name="Oxygen">
+      <fraction n="0.99757" ref="O16"/>
+      <fraction n="0.00038" ref="O17"/>
+      <fraction n="0.00205" ref="O18"/>
+    </element>
+    <isotope N="36" Z="18" name="Ar36">
+      <atom unit="g/mole" value="35.9675"/>
+    </isotope>
+    <isotope N="38" Z="18" name="Ar38">
+      <atom unit="g/mole" value="37.9627"/>
+    </isotope>
+    <isotope N="40" Z="18" name="Ar40">
+      <atom unit="g/mole" value="39.9624"/>
+    </isotope>
+    <element name="Argon">
+      <fraction n="0.003365" ref="Ar36"/>
+      <fraction n="0.000632" ref="Ar38"/>
+      <fraction n="0.996003" ref="Ar40"/>
+    </element>
+    <material name="Air" state="gas">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="85.6718922256864"/>
+      <D unit="g/cm3" value="0.0012929"/>
+      <fraction n="0.755077538769385" ref="Nitrogen"/>
+      <fraction n="0.232116058029015" ref="Oxygen"/>
+      <fraction n="0.0128064032016008" ref="Argon"/>
+    </material>
+    <isotope N="28" Z="14" name="Si28">
+      <atom unit="g/mole" value="27.9769"/>
+    </isotope>
+    <isotope N="29" Z="14" name="Si29">
+      <atom unit="g/mole" value="28.9765"/>
+    </isotope>
+    <isotope N="30" Z="14" name="Si30">
+      <atom unit="g/mole" value="29.9738"/>
+    </isotope>
+    <element name="Silicon">
+      <fraction n="0.922296077703922" ref="Si28"/>
+      <fraction n="0.0468319531680468" ref="Si29"/>
+      <fraction n="0.0308719691280309" ref="Si30"/>
+    </element>
+    <material name="AerogelBAC" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="125.663004061076"/>
+      <D unit="g/cm3" value="0.377"/>
+      <fraction n="0.467434920603219" ref="Silicon"/>
+      <fraction n="0.532565079396781" ref="Oxygen"/>
+    </material>
+    <material name="QuartzKVC" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="125.663004061076"/>
+      <D unit="g/cm3" value="2.64"/>
+      <fraction n="0.467434920603219" ref="Silicon"/>
+      <fraction n="0.532565079396781" ref="Oxygen"/>
+    </material>
+    <isotope N="54" Z="26" name="Fe54">
+      <atom unit="g/mole" value="53.9396"/>
+    </isotope>
+    <isotope N="56" Z="26" name="Fe56">
+      <atom unit="g/mole" value="55.9349"/>
+    </isotope>
+    <isotope N="57" Z="26" name="Fe57">
+      <atom unit="g/mole" value="56.9354"/>
+    </isotope>
+    <isotope N="58" Z="26" name="Fe58">
+      <atom unit="g/mole" value="57.9333"/>
+    </isotope>
+    <element name="Fe">
+      <fraction n="0.05845" ref="Fe54"/>
+      <fraction n="0.91754" ref="Fe56"/>
+      <fraction n="0.02119" ref="Fe57"/>
+      <fraction n="0.00282" ref="Fe58"/>
+    </element>
+    <material name="Iron" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="286"/>
+      <D unit="g/cm3" value="7.87"/>
+      <fraction n="1" ref="Fe"/>
+    </material>
+    <isotope N="63" Z="29" name="Cu63">
+      <atom unit="g/mole" value="62.9296"/>
+    </isotope>
+    <isotope N="65" Z="29" name="Cu65">
+      <atom unit="g/mole" value="64.9278"/>
+    </isotope>
+    <element name="Cu">
+      <fraction n="0.6917" ref="Cu63"/>
+      <fraction n="0.3083" ref="Cu65"/>
+    </element>
+    <material name="Copper" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="322"/>
+      <D unit="g/cm3" value="8.96"/>
+      <fraction n="1" ref="Cu"/>
+    </material>
+    <material name="Kapton" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="77.2113678994328"/>
+      <D unit="g/cm3" value="1.42"/>
+      <fraction n="0.0273" ref="Hydrogen"/>
+      <fraction n="0.7213" ref="Carbon"/>
+      <fraction n="0.0765" ref="Nitrogen"/>
+      <fraction n="0.1749" ref="Oxygen"/>
+    </material>
+    <material Z="13" name="Aluminum" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="166"/>
+      <D unit="g/cm3" value="2.699"/>
+      <atom unit="g/mole" value="26.9815"/>
+    </material>
+    <material name="Mylar" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="75.9672951304697"/>
+      <D unit="g/cm3" value="1.39"/>
+      <fraction n="0.625015871271396" ref="Carbon"/>
+      <fraction n="0.0419601030581494" ref="Hydrogen"/>
+      <fraction n="0.333024025670455" ref="Oxygen"/>
+    </material>
+    <material name="G10" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="96.3605255313062"/>
+      <D unit="g/cm3" value="1.7"/>
+      <fraction n="0.283288104875152" ref="Silicon"/>
+      <fraction n="0.32276012213701" ref="Oxygen"/>
+      <fraction n="0.363451613215586" ref="Carbon"/>
+      <fraction n="0.0305001597722519" ref="Hydrogen"/>
+    </material>
+    <isotope N="1" Z="1" name="H1">
+      <atom unit="g/mole" value="1.00782503081372"/>
+    </isotope>
+    <isotope N="2" Z="1" name="H2">
+      <atom unit="g/mole" value="2.01410199966617"/>
+    </isotope>
+    <element name="H">
+      <fraction n="0.999885" ref="H1"/>
+      <fraction n="0.000115" ref="H2"/>
+    </element>
+    <material name="LH2" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="19.2"/>
+      <D unit="g/cm3" value="0.07099"/>
+      <fraction n="1" ref="H"/>
+    </material>
+    <isotope N="36" Z="18" name="Ar36">
+      <atom unit="g/mole" value="35.9675"/>
+    </isotope>
+    <isotope N="38" Z="18" name="Ar38">
+      <atom unit="g/mole" value="37.9627"/>
+    </isotope>
+    <isotope N="40" Z="18" name="Ar40">
+      <atom unit="g/mole" value="39.9624"/>
+    </isotope>
+    <element name="Ar">
+      <fraction n="0.003365" ref="Ar36"/>
+      <fraction n="0.000632" ref="Ar38"/>
+      <fraction n="0.996003" ref="Ar40"/>
+    </element>
+    <material name="P10" state="gas">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="173.09902016064"/>
+      <D unit="g/cm3" value="0.00156118991983626"/>
+      <fraction n="0.957206803939123" ref="Ar"/>
+      <fraction n="0.0320386939583462" ref="Carbon"/>
+      <fraction n="0.0107545021025312" ref="Hydrogen"/>
+    </material>
+    <material name="Scintillator" state="solid">
+      <T unit="K" value="293.15"/>
+      <MEE unit="eV" value="65.9436601819465"/>
+      <D unit="g/cm3" value="1.032"/>
+      <fraction n="0.922578950360014" ref="Carbon"/>
+      <fraction n="0.0774210496399861" ref="Hydrogen"/>
+    </material>
+  </materials>
+
+  <solids>
+    <box lunit="mm" name="Bh2OuterSegmentSolid" x="14" y="100" z="5"/>
+    <box lunit="mm" name="Bh2InnerSegmentSolid" x="14" y="100" z="5"/>
+    <box lunit="mm" name="Bh2MotherSolid" x="230" y="120" z="25"/>
+    <box lunit="mm" name="BacSolid" x="115" y="115" z="37"/>
+    <box lunit="mm" name="BacMotherSolid" x="135" y="135" z="57"/>
+    <box lunit="mm" name="KvcSolid" x="26" y="120" z="20"/>
+    <box lunit="mm" name="KvcMotherSolid" x="228" y="140" z="40"/>
+    <box lunit="mm" name="Box0Solid" x="1550" y="1200" z="950"/>
+    <box lunit="mm" name="BoxOuter0Solid" x="4000" y="4000" z="4000"/>
+    <box lunit="mm" name="BoxInner0Solid" x="2899.138" y="2899.138" z="4000"/>
+    <subtraction name="Corner0Solid">
+      <first ref="BoxOuter0Solid"/>
+      <second ref="BoxInner0Solid"/>
+    </subtraction>
+    <subtraction name="Octa0Solid">
+      <first ref="Box0Solid"/>
+      <second ref="Corner0Solid"/>
+      <rotation name="Octa0Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <box lunit="mm" name="BoxSide0Solid" x="848.528137423857" y="848.528137423857" z="300"/>
+    <subtraction name="Side1-0Solid">
+      <first ref="Octa0Solid"/>
+      <second ref="BoxSide0Solid"/>
+      <position name="Side1-0Solid_pos" unit="mm" x="0" y="600" z="0"/>
+      <rotation name="Side1-0Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <subtraction name="Side2-0Solid">
+      <first ref="Side1-0Solid"/>
+      <second ref="BoxSide0Solid"/>
+      <position name="Side2-0Solid_pos" unit="mm" x="0" y="-600" z="0"/>
+      <rotation name="Side2-0Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="Tube0Solid" rmax="400" rmin="0" startphi="0" z="4000"/>
+    <subtraction name="Chamber0Solid">
+      <first ref="Side2-0Solid"/>
+      <second ref="Tube0Solid"/>
+    </subtraction>
+    <box lunit="mm" name="Box1Solid" x="1530" y="1180" z="890"/>
+    <box lunit="mm" name="BoxOuter1Solid" x="4000" y="4000" z="4000"/>
+    <box lunit="mm" name="BoxInner1Solid" x="2859.138" y="2859.138" z="4000"/>
+    <subtraction name="Corner1Solid">
+      <first ref="BoxOuter1Solid"/>
+      <second ref="BoxInner1Solid"/>
+    </subtraction>
+    <subtraction name="Octa1Solid">
+      <first ref="Box1Solid"/>
+      <second ref="Corner1Solid"/>
+      <rotation name="Octa1Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <box lunit="mm" name="BoxSide1Solid" x="834.386001800126" y="834.386001800126" z="320"/>
+    <subtraction name="Side1-1Solid">
+      <first ref="Octa1Solid"/>
+      <second ref="BoxSide1Solid"/>
+      <position name="Side1-1Solid_pos" unit="mm" x="0" y="590" z="0"/>
+      <rotation name="Side1-1Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <subtraction name="Side2-1Solid">
+      <first ref="Side1-1Solid"/>
+      <second ref="BoxSide1Solid"/>
+      <position name="Side2-1Solid_pos" unit="mm" x="0" y="-590" z="0"/>
+      <rotation name="Side2-1Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="Tube1Solid" rmax="410" rmin="0" startphi="0" z="4000"/>
+    <subtraction name="Chamber1Solid">
+      <first ref="Side2-1Solid"/>
+      <second ref="Tube1Solid"/>
+    </subtraction>
+    <subtraction name="Frame1Solid">
+      <first ref="Chamber0Solid"/>
+      <second ref="Chamber1Solid"/>
+    </subtraction>
+    <box lunit="mm" name="Box2Solid" x="1480" y="1140" z="732"/>
+    <box lunit="mm" name="BoxOuter2Solid" x="4000" y="4000" z="4000"/>
+    <box lunit="mm" name="BoxInner2Solid" x="2715.29" y="2715.29" z="4000"/>
+    <subtraction name="Corner2Solid">
+      <first ref="BoxOuter2Solid"/>
+      <second ref="BoxInner2Solid"/>
+    </subtraction>
+    <subtraction name="Octa2Solid">
+      <first ref="Box2Solid"/>
+      <second ref="Corner2Solid"/>
+      <rotation name="Octa2Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <box lunit="mm" name="BoxSide2Solid" x="806.101730552664" y="806.101730552664" z="348"/>
+    <subtraction name="Side1-2Solid">
+      <first ref="Octa2Solid"/>
+      <second ref="BoxSide2Solid"/>
+      <position name="Side1-2Solid_pos" unit="mm" x="0" y="570" z="0"/>
+      <rotation name="Side1-2Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <subtraction name="Side2-2Solid">
+      <first ref="Side1-2Solid"/>
+      <second ref="BoxSide2Solid"/>
+      <position name="Side2-2Solid_pos" unit="mm" x="0" y="-570" z="0"/>
+      <rotation name="Side2-2Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="Tube2Solid" rmax="425" rmin="0" startphi="0" z="4000"/>
+    <subtraction name="Chamber2Solid">
+      <first ref="Side2-2Solid"/>
+      <second ref="Tube2Solid"/>
+    </subtraction>
+    <box lunit="mm" name="Box3Solid" x="1470" y="1130" z="712"/>
+    <box lunit="mm" name="BoxOuter3Solid" x="4000" y="4000" z="4000"/>
+    <box lunit="mm" name="BoxInner3Solid" x="2695.29" y="2695.29" z="4000"/>
+    <subtraction name="Corner3Solid">
+      <first ref="BoxOuter3Solid"/>
+      <second ref="BoxInner3Solid"/>
+    </subtraction>
+    <subtraction name="Octa3Solid">
+      <first ref="Box3Solid"/>
+      <second ref="Corner3Solid"/>
+      <rotation name="Octa3Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <box lunit="mm" name="BoxSide3Solid" x="799.030662740799" y="799.030662740799" z="358"/>
+    <subtraction name="Side1-3Solid">
+      <first ref="Octa3Solid"/>
+      <second ref="BoxSide3Solid"/>
+      <position name="Side1-3Solid_pos" unit="mm" x="0" y="565" z="0"/>
+      <rotation name="Side1-3Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <subtraction name="Side2-3Solid">
+      <first ref="Side1-3Solid"/>
+      <second ref="BoxSide3Solid"/>
+      <position name="Side2-3Solid_pos" unit="mm" x="0" y="-565" z="0"/>
+      <rotation name="Side2-3Solid_rot" unit="deg" x="0" y="0" z="-45"/>
+    </subtraction>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="Tube3Solid" rmax="430" rmin="0" startphi="0" z="4000"/>
+    <subtraction name="Chamber3Solid">
+      <first ref="Side2-3Solid"/>
+      <second ref="Tube3Solid"/>
+    </subtraction>
+    <subtraction name="Frame2Solid">
+      <first ref="Chamber2Solid"/>
+      <second ref="Chamber3Solid"/>
+    </subtraction>
+    <union name="ShsMagnetSolid">
+      <first ref="Frame1Solid"/>
+      <second ref="Frame2Solid"/>
+    </union>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="CoilSupMainSolid" rmax="545" rmin="445" startphi="0" z="112"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="CoilSupSubSolid" rmax="565" rmin="465" startphi="0" z="62"/>
+    <subtraction name="CoilSupSolid">
+      <first ref="CoilSupMainSolid"/>
+      <second ref="CoilSupSubSolid"/>
+    </subtraction>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="CoilSolid" rmax="535" rmin="466" startphi="0" z="60"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetKapton" rmax="40.25" rmin="40" startphi="0" z="100"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetAl" rmax="48.4" rmin="48.3999975" startphi="0" z="100"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetMylar" rmax="48.5" rmin="48.4" startphi="0" z="100"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetGFRP" rmax="50" rmin="48.5" startphi="0" z="100"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetG10" rmax="40" rmin="0" startphi="0" z="12"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetSolid" rmax="40" rmin="0" startphi="0" z="100"/>
+    <tube aunit="deg" deltaphi="116" lunit="mm" name="TargetHolderWindowSolid" rmax="56.5" rmin="53.5" startphi="32" z="100"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetHolderSideSolid" rmax="56.5" rmin="53.5" startphi="0" z="431"/>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TargetHolderBottomSolid" rmax="53.5" rmin="0" startphi="0" z="1.5"/>
+    <union name="TargetholderSolid">
+      <first ref="TargetHolderSideSolid"/>
+      <second ref="TargetHolderBottomSolid"/>
+      <position name="TargetholderSolid_pos" unit="mm" x="0" y="0" z="-214.75"/>
+    </union>
+    <box lunit="mm" name="GasVesselWindowSolid" x="246.9" y="540" z="10"/>
+    <polyhedra aunit="deg" deltaphi="360" lunit="mm" name="FieldCageSolid" numsides="8" startphi="22.5">
+      <zplane rmax="293" rmin="292" z="-281"/>
+      <zplane rmax="293" rmin="292" z="281"/>
+    </polyhedra>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid0" rmax="14.85" rmin="14.75" startphi="0" z="562"/>
+    <polyhedra aunit="deg" deltaphi="360" lunit="mm" name="TpcP10Solid" numsides="8" startphi="22.5">
+      <zplane rmax="317" rmin="0" z="-303"/>
+      <zplane rmax="317" rmin="0" z="303"/>
+    </polyhedra>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcTargetSpaceSolid" rmax="53.5" rmin="0" startphi="0" z="431"/>
+    <subtraction name="TpcP10Solid">
+      <first ref="TpcP10Solid"/>
+      <second ref="TpcTargetSpaceSolid"/>
+      <position name="TpcP10Solid_pos" unit="mm" x="0" y="143" z="94.5"/>
+    </subtraction>
+    <subtraction name="TpcP10Solid">
+      <first ref="TpcP10Solid"/>
+      <second ref="TargetHolderSideSolid"/>
+      <position name="TpcP10Solid_pos" unit="mm" x="0" y="143" z="94.5"/>
+    </subtraction>
+    <intersection name="TpcPadSolid0">
+      <first ref="TpcPadSolid0"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid0_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <polyhedra aunit="deg" deltaphi="360" lunit="mm" name="TpcEffectiveVolumeSolid" numsides="8" startphi="22.5">
+      <zplane rmax="250" rmin="0" z="-281"/>
+      <zplane rmax="250" rmin="0" z="281"/>
+    </polyhedra>
+    <intersection name="TpcPadSolid0">
+      <first ref="TpcPadSolid0"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid0_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid1" rmax="24.35" rmin="24.25" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid1">
+      <first ref="TpcPadSolid1"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid1_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid1">
+      <first ref="TpcPadSolid1"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid1_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid2" rmax="33.85" rmin="33.75" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid2">
+      <first ref="TpcPadSolid2"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid2_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid2">
+      <first ref="TpcPadSolid2"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid2_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid3" rmax="43.35" rmin="43.25" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid3">
+      <first ref="TpcPadSolid3"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid3_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid3">
+      <first ref="TpcPadSolid3"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid3_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid4" rmax="52.85" rmin="52.75" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid4">
+      <first ref="TpcPadSolid4"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid4_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid4">
+      <first ref="TpcPadSolid4"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid4_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid5" rmax="62.35" rmin="62.25" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid5">
+      <first ref="TpcPadSolid5"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid5_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid5">
+      <first ref="TpcPadSolid5"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid5_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid6" rmax="71.85" rmin="71.75" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid6">
+      <first ref="TpcPadSolid6"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid6_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid6">
+      <first ref="TpcPadSolid6"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid6_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid7" rmax="81.35" rmin="81.25" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid7">
+      <first ref="TpcPadSolid7"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid7_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid7">
+      <first ref="TpcPadSolid7"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid7_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid8" rmax="90.85" rmin="90.75" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid8">
+      <first ref="TpcPadSolid8"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid8_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid8">
+      <first ref="TpcPadSolid8"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid8_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="360" lunit="mm" name="TpcPadSolid9" rmax="100.35" rmin="100.25" startphi="0" z="562"/>
+    <intersection name="TpcPadSolid9">
+      <first ref="TpcPadSolid9"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid9_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid9">
+      <first ref="TpcPadSolid9"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid9_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="310.705394190871" lunit="mm" name="TpcPadSolid10" rmax="111.6" rmin="111.5" startphi="-245.352697095436" z="562"/>
+    <intersection name="TpcPadSolid10">
+      <first ref="TpcPadSolid10"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid10_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid10">
+      <first ref="TpcPadSolid10"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid10_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="289.594095940959" lunit="mm" name="TpcPadSolid11" rmax="124.6" rmin="124.5" startphi="-234.79704797048" z="562"/>
+    <intersection name="TpcPadSolid11">
+      <first ref="TpcPadSolid11"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid11_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid11">
+      <first ref="TpcPadSolid11"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid11_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="276" lunit="mm" name="TpcPadSolid12" rmax="137.6" rmin="137.5" startphi="-228" z="562"/>
+    <intersection name="TpcPadSolid12">
+      <first ref="TpcPadSolid12"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid12_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid12">
+      <first ref="TpcPadSolid12"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid12_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="233.454545454545" lunit="mm" name="TpcPadSolid13" rmax="150.6" rmin="150.5" startphi="-206.727272727273" z="562"/>
+    <intersection name="TpcPadSolid13">
+      <first ref="TpcPadSolid13"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid13_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid13">
+      <first ref="TpcPadSolid13"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid13_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="212" lunit="mm" name="TpcPadSolid14" rmax="163.6" rmin="163.5" startphi="-196" z="562"/>
+    <intersection name="TpcPadSolid14">
+      <first ref="TpcPadSolid14"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid14_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid14">
+      <first ref="TpcPadSolid14"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid14_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="197.538461538462" lunit="mm" name="TpcPadSolid15" rmax="176.6" rmin="176.5" startphi="-188.769230769231" z="562"/>
+    <intersection name="TpcPadSolid15">
+      <first ref="TpcPadSolid15"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid15_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid15">
+      <first ref="TpcPadSolid15"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid15_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="188.571428571429" lunit="mm" name="TpcPadSolid16" rmax="189.6" rmin="189.5" startphi="-184.285714285714" z="562"/>
+    <intersection name="TpcPadSolid16">
+      <first ref="TpcPadSolid16"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid16_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid16">
+      <first ref="TpcPadSolid16"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid16_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="179.599109131403" lunit="mm" name="TpcPadSolid17" rmax="202.6" rmin="202.5" startphi="180.200445434298" z="562"/>
+    <intersection name="TpcPadSolid17">
+      <first ref="TpcPadSolid17"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid17_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid17">
+      <first ref="TpcPadSolid17"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid17_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="174.363256784969" lunit="mm" name="TpcPadSolid18" rmax="215.6" rmin="215.5" startphi="182.818371607516" z="562"/>
+    <intersection name="TpcPadSolid18">
+      <first ref="TpcPadSolid18"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid18_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid18">
+      <first ref="TpcPadSolid18"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid18_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="168.330058939096" lunit="mm" name="TpcPadSolid19" rmax="228.6" rmin="228.5" startphi="185.834970530452" z="562"/>
+    <intersection name="TpcPadSolid19">
+      <first ref="TpcPadSolid19"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid19_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid19">
+      <first ref="TpcPadSolid19"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid19_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="162.968460111317" lunit="mm" name="TpcPadSolid20" rmax="241.6" rmin="241.5" startphi="188.515769944341" z="562"/>
+    <intersection name="TpcPadSolid20">
+      <first ref="TpcPadSolid20"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid20_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid20">
+      <first ref="TpcPadSolid20"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid20_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="146.783831282953" lunit="mm" name="TpcPadSolid21" rmax="254.6" rmin="254.5" startphi="196.608084358524" z="562"/>
+    <intersection name="TpcPadSolid21">
+      <first ref="TpcPadSolid21"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid21_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid21">
+      <first ref="TpcPadSolid21"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid21_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="131.0183639399" lunit="mm" name="TpcPadSolid22" rmax="267.6" rmin="267.5" startphi="204.49081803005" z="562"/>
+    <intersection name="TpcPadSolid22">
+      <first ref="TpcPadSolid22"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid22_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid22">
+      <first ref="TpcPadSolid22"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid22_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="120.382165605096" lunit="mm" name="TpcPadSolid23" rmax="280.6" rmin="280.5" startphi="209.808917197452" z="562"/>
+    <intersection name="TpcPadSolid23">
+      <first ref="TpcPadSolid23"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid23_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid23">
+      <first ref="TpcPadSolid23"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid23_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="112.705167173252" lunit="mm" name="TpcPadSolid24" rmax="293.6" rmin="293.5" startphi="213.647416413374" z="562"/>
+    <intersection name="TpcPadSolid24">
+      <first ref="TpcPadSolid24"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid24_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid24">
+      <first ref="TpcPadSolid24"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid24_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="105.697674418605" lunit="mm" name="TpcPadSolid25" rmax="306.6" rmin="306.5" startphi="217.151162790698" z="562"/>
+    <intersection name="TpcPadSolid25">
+      <first ref="TpcPadSolid25"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid25_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid25">
+      <first ref="TpcPadSolid25"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid25_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="100.278551532033" lunit="mm" name="TpcPadSolid26" rmax="319.6" rmin="319.5" startphi="219.860724233983" z="562"/>
+    <intersection name="TpcPadSolid26">
+      <first ref="TpcPadSolid26"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid26_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid26">
+      <first ref="TpcPadSolid26"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid26_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="94.331550802139" lunit="mm" name="TpcPadSolid27" rmax="332.6" rmin="332.5" startphi="222.83422459893" z="562"/>
+    <intersection name="TpcPadSolid27">
+      <first ref="TpcPadSolid27"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid27_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid27">
+      <first ref="TpcPadSolid27"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid27_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="82.4710424710425" lunit="mm" name="TpcPadSolid28" rmax="345.6" rmin="345.5" startphi="228.764478764479" z="562"/>
+    <intersection name="TpcPadSolid28">
+      <first ref="TpcPadSolid28"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid28_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid28">
+      <first ref="TpcPadSolid28"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid28_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="57.9925650557621" lunit="mm" name="TpcPadSolid29" rmax="358.6" rmin="358.5" startphi="241.003717472119" z="562"/>
+    <intersection name="TpcPadSolid29">
+      <first ref="TpcPadSolid29"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid29_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid29">
+      <first ref="TpcPadSolid29"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid29_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="46.4516129032258" lunit="mm" name="TpcPadSolid30" rmax="371.6" rmin="371.5" startphi="246.774193548387" z="562"/>
+    <intersection name="TpcPadSolid30">
+      <first ref="TpcPadSolid30"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid30_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid30">
+      <first ref="TpcPadSolid30"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid30_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <tube aunit="deg" deltaphi="37.3702422145329" lunit="mm" name="TpcPadSolid31" rmax="384.6" rmin="384.5" startphi="251.314878892734" z="562"/>
+    <intersection name="TpcPadSolid31">
+      <first ref="TpcPadSolid31"/>
+      <second ref="TpcP10Solid"/>
+      <position name="TpcPadSolid31_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <intersection name="TpcPadSolid31">
+      <first ref="TpcPadSolid31"/>
+      <second ref="TpcEffectiveVolumeSolid"/>
+      <position name="TpcPadSolid31_pos" unit="mm" x="0" y="-143" z="0"/>
+    </intersection>
+    <box lunit="mm" name="DeadSolid" x="10" y="500" z="0.002"/>
+    <polyhedra aunit="deg" deltaphi="360" lunit="mm" name="TpcGasVesselSolid" numsides="8" startphi="22.5">
+      <zplane rmax="327" rmin="0" z="-310"/>
+      <zplane rmax="327" rmin="0" z="310"/>
+    </polyhedra>
+    <subtraction name="TpcGasVesselSolid">
+      <first ref="TpcGasVesselSolid"/>
+      <second ref="TpcTargetSpaceSolid"/>
+      <position name="TpcGasVesselSolid_pos" unit="mm" x="0" y="143" z="96"/>
+    </subtraction>
+    <tessellated aunit="deg" lunit="mm" name="HtofScintCornerTessP">
+      <triangular vertex1="HtofScintCornerTessP_v0" vertex2="HtofScintCornerTessP_v1" vertex3="HtofScintCornerTessP_v2"/>
+      <triangular vertex1="HtofScintCornerTessP_v1" vertex2="HtofScintCornerTessP_v3" vertex3="HtofScintCornerTessP_v2"/>
+      <triangular vertex1="HtofScintCornerTessP_v2" vertex2="HtofScintCornerTessP_v4" vertex3="HtofScintCornerTessP_v0"/>
+      <triangular vertex1="HtofScintCornerTessP_v4" vertex2="HtofScintCornerTessP_v5" vertex3="HtofScintCornerTessP_v0"/>
+      <triangular vertex1="HtofScintCornerTessP_v3" vertex2="HtofScintCornerTessP_v1" vertex3="HtofScintCornerTessP_v6"/>
+      <triangular vertex1="HtofScintCornerTessP_v1" vertex2="HtofScintCornerTessP_v7" vertex3="HtofScintCornerTessP_v8"/>
+      <triangular vertex1="HtofScintCornerTessP_v6" vertex2="HtofScintCornerTessP_v1" vertex3="HtofScintCornerTessP_v8"/>
+      <triangular vertex1="HtofScintCornerTessP_v9" vertex2="HtofScintCornerTessP_v3" vertex3="HtofScintCornerTessP_v10"/>
+      <triangular vertex1="HtofScintCornerTessP_v3" vertex2="HtofScintCornerTessP_v6" vertex3="HtofScintCornerTessP_v10"/>
+      <triangular vertex1="HtofScintCornerTessP_v7" vertex2="HtofScintCornerTessP_v9" vertex3="HtofScintCornerTessP_v11"/>
+      <triangular vertex1="HtofScintCornerTessP_v8" vertex2="HtofScintCornerTessP_v7" vertex3="HtofScintCornerTessP_v11"/>
+      <triangular vertex1="HtofScintCornerTessP_v10" vertex2="HtofScintCornerTessP_v6" vertex3="HtofScintCornerTessP_v11"/>
+      <triangular vertex1="HtofScintCornerTessP_v6" vertex2="HtofScintCornerTessP_v8" vertex3="HtofScintCornerTessP_v11"/>
+      <triangular vertex1="HtofScintCornerTessP_v9" vertex2="HtofScintCornerTessP_v10" vertex3="HtofScintCornerTessP_v11"/>
+      <triangular vertex1="HtofScintCornerTessP_v5" vertex2="HtofScintCornerTessP_v7" vertex3="HtofScintCornerTessP_v0"/>
+      <triangular vertex1="HtofScintCornerTessP_v7" vertex2="HtofScintCornerTessP_v1" vertex3="HtofScintCornerTessP_v0"/>
+      <triangular vertex1="HtofScintCornerTessP_v12" vertex2="HtofScintCornerTessP_v13" vertex3="HtofScintCornerTessP_v14"/>
+      <triangular vertex1="HtofScintCornerTessP_v15" vertex2="HtofScintCornerTessP_v13" vertex3="HtofScintCornerTessP_v12"/>
+      <triangular vertex1="HtofScintCornerTessP_v16" vertex2="HtofScintCornerTessP_v17" vertex3="HtofScintCornerTessP_v18"/>
+      <triangular vertex1="HtofScintCornerTessP_v19" vertex2="HtofScintCornerTessP_v16" vertex3="HtofScintCornerTessP_v18"/>
+      <triangular vertex1="HtofScintCornerTessP_v13" vertex2="HtofScintCornerTessP_v16" vertex3="HtofScintCornerTessP_v20"/>
+      <triangular vertex1="HtofScintCornerTessP_v16" vertex2="HtofScintCornerTessP_v19" vertex3="HtofScintCornerTessP_v20"/>
+      <triangular vertex1="HtofScintCornerTessP_v17" vertex2="HtofScintCornerTessP_v14" vertex3="HtofScintCornerTessP_v21"/>
+      <triangular vertex1="HtofScintCornerTessP_v14" vertex2="HtofScintCornerTessP_v13" vertex3="HtofScintCornerTessP_v21"/>
+      <triangular vertex1="HtofScintCornerTessP_v20" vertex2="HtofScintCornerTessP_v19" vertex3="HtofScintCornerTessP_v21"/>
+      <triangular vertex1="HtofScintCornerTessP_v13" vertex2="HtofScintCornerTessP_v20" vertex3="HtofScintCornerTessP_v21"/>
+      <triangular vertex1="HtofScintCornerTessP_v18" vertex2="HtofScintCornerTessP_v17" vertex3="HtofScintCornerTessP_v21"/>
+      <triangular vertex1="HtofScintCornerTessP_v19" vertex2="HtofScintCornerTessP_v18" vertex3="HtofScintCornerTessP_v21"/>
+      <triangular vertex1="HtofScintCornerTessP_v12" vertex2="HtofScintCornerTessP_v14" vertex3="HtofScintCornerTessP_v22"/>
+      <triangular vertex1="HtofScintCornerTessP_v14" vertex2="HtofScintCornerTessP_v17" vertex3="HtofScintCornerTessP_v22"/>
+      <triangular vertex1="HtofScintCornerTessP_v15" vertex2="HtofScintCornerTessP_v12" vertex3="HtofScintCornerTessP_v23"/>
+      <triangular vertex1="HtofScintCornerTessP_v23" vertex2="HtofScintCornerTessP_v12" vertex3="HtofScintCornerTessP_v22"/>
+      <triangular vertex1="HtofScintCornerTessP_v17" vertex2="HtofScintCornerTessP_v16" vertex3="HtofScintCornerTessP_v9"/>
+      <triangular vertex1="HtofScintCornerTessP_v7" vertex2="HtofScintCornerTessP_v17" vertex3="HtofScintCornerTessP_v9"/>
+      <triangular vertex1="HtofScintCornerTessP_v4" vertex2="HtofScintCornerTessP_v23" vertex3="HtofScintCornerTessP_v5"/>
+      <triangular vertex1="HtofScintCornerTessP_v5" vertex2="HtofScintCornerTessP_v23" vertex3="HtofScintCornerTessP_v22"/>
+      <triangular vertex1="HtofScintCornerTessP_v23" vertex2="HtofScintCornerTessP_v13" vertex3="HtofScintCornerTessP_v15"/>
+      <triangular vertex1="HtofScintCornerTessP_v13" vertex2="HtofScintCornerTessP_v23" vertex3="HtofScintCornerTessP_v16"/>
+      <triangular vertex1="HtofScintCornerTessP_v4" vertex2="HtofScintCornerTessP_v9" vertex3="HtofScintCornerTessP_v16"/>
+      <triangular vertex1="HtofScintCornerTessP_v4" vertex2="HtofScintCornerTessP_v16" vertex3="HtofScintCornerTessP_v23"/>
+      <triangular vertex1="HtofScintCornerTessP_v3" vertex2="HtofScintCornerTessP_v9" vertex3="HtofScintCornerTessP_v4"/>
+      <triangular vertex1="HtofScintCornerTessP_v2" vertex2="HtofScintCornerTessP_v3" vertex3="HtofScintCornerTessP_v4"/>
+      <triangular vertex1="HtofScintCornerTessP_v22" vertex2="HtofScintCornerTessP_v17" vertex3="HtofScintCornerTessP_v5"/>
+      <triangular vertex1="HtofScintCornerTessP_v17" vertex2="HtofScintCornerTessP_v7" vertex3="HtofScintCornerTessP_v5"/>
+    </tessellated>
+    <box lunit="mm" name="window_dummy" x="68" y="350" z="10"/>
+    <arb8 dz="50" lunit="mm" name="HtofLG_upper" v1x="-34" v1y="-5" v2x="-34" v2y="5" v3x="34" v3y="5" v4x="34" v4y="-5" v5x="-17.5" v5y="-5" v6x="-17.5" v6y="-3" v7x="17.5" v7y="-3" v8x="17.5" v8y="-5"/>
+    <union name="HtofSolid_upper">
+      <first ref="window_dummy"/>
+      <second ref="HtofLG_upper"/>
+      <position name="HtofSolid_upper_pos" unit="mm" x="0" y="225" z="0"/>
+      <rotation name="HtofSolid_upper_rot" unit="deg" x="90" y="0" z="180"/>
+    </union>
+    <box lunit="mm" name="window_dummy" x="68" y="338" z="10"/>
+    <arb8 dz="50" lunit="mm" name="HtofLG_lower" v1x="-34" v1y="-5" v2x="-34" v2y="5" v3x="34" v3y="5" v4x="34" v4y="-5" v5x="-17.5" v5y="3" v6x="-17.5" v6y="5" v7x="17.5" v7y="5" v8x="17.5" v8y="3"/>
+    <union name="HtofSolid_lower">
+      <first ref="window_dummy"/>
+      <second ref="HtofLG_lower"/>
+      <position name="HtofSolid_lower_pos" unit="mm" x="0" y="-219" z="0"/>
+      <rotation name="HtofSolid_lower_rot" unit="deg" x="-90" y="0" z="180"/>
+    </union>
+    <tessellated aunit="deg" lunit="mm" name="HtofScintCornerTessM">
+      <triangular vertex1="HtofScintCornerTessM_v0" vertex2="HtofScintCornerTessM_v1" vertex3="HtofScintCornerTessM_v2"/>
+      <triangular vertex1="HtofScintCornerTessM_v2" vertex2="HtofScintCornerTessM_v1" vertex3="HtofScintCornerTessM_v3"/>
+      <triangular vertex1="HtofScintCornerTessM_v1" vertex2="HtofScintCornerTessM_v0" vertex3="HtofScintCornerTessM_v4"/>
+      <triangular vertex1="HtofScintCornerTessM_v4" vertex2="HtofScintCornerTessM_v0" vertex3="HtofScintCornerTessM_v5"/>
+      <triangular vertex1="HtofScintCornerTessM_v3" vertex2="HtofScintCornerTessM_v6" vertex3="HtofScintCornerTessM_v2"/>
+      <triangular vertex1="HtofScintCornerTessM_v2" vertex2="HtofScintCornerTessM_v7" vertex3="HtofScintCornerTessM_v8"/>
+      <triangular vertex1="HtofScintCornerTessM_v6" vertex2="HtofScintCornerTessM_v7" vertex3="HtofScintCornerTessM_v2"/>
+      <triangular vertex1="HtofScintCornerTessM_v9" vertex2="HtofScintCornerTessM_v10" vertex3="HtofScintCornerTessM_v3"/>
+      <triangular vertex1="HtofScintCornerTessM_v3" vertex2="HtofScintCornerTessM_v10" vertex3="HtofScintCornerTessM_v6"/>
+      <triangular vertex1="HtofScintCornerTessM_v8" vertex2="HtofScintCornerTessM_v11" vertex3="HtofScintCornerTessM_v9"/>
+      <triangular vertex1="HtofScintCornerTessM_v7" vertex2="HtofScintCornerTessM_v11" vertex3="HtofScintCornerTessM_v8"/>
+      <triangular vertex1="HtofScintCornerTessM_v10" vertex2="HtofScintCornerTessM_v11" vertex3="HtofScintCornerTessM_v6"/>
+      <triangular vertex1="HtofScintCornerTessM_v6" vertex2="HtofScintCornerTessM_v11" vertex3="HtofScintCornerTessM_v7"/>
+      <triangular vertex1="HtofScintCornerTessM_v9" vertex2="HtofScintCornerTessM_v11" vertex3="HtofScintCornerTessM_v10"/>
+      <triangular vertex1="HtofScintCornerTessM_v5" vertex2="HtofScintCornerTessM_v0" vertex3="HtofScintCornerTessM_v8"/>
+      <triangular vertex1="HtofScintCornerTessM_v8" vertex2="HtofScintCornerTessM_v0" vertex3="HtofScintCornerTessM_v2"/>
+      <triangular vertex1="HtofScintCornerTessM_v12" vertex2="HtofScintCornerTessM_v13" vertex3="HtofScintCornerTessM_v14"/>
+      <triangular vertex1="HtofScintCornerTessM_v15" vertex2="HtofScintCornerTessM_v12" vertex3="HtofScintCornerTessM_v14"/>
+      <triangular vertex1="HtofScintCornerTessM_v16" vertex2="HtofScintCornerTessM_v17" vertex3="HtofScintCornerTessM_v18"/>
+      <triangular vertex1="HtofScintCornerTessM_v19" vertex2="HtofScintCornerTessM_v17" vertex3="HtofScintCornerTessM_v16"/>
+      <triangular vertex1="HtofScintCornerTessM_v14" vertex2="HtofScintCornerTessM_v20" vertex3="HtofScintCornerTessM_v16"/>
+      <triangular vertex1="HtofScintCornerTessM_v16" vertex2="HtofScintCornerTessM_v20" vertex3="HtofScintCornerTessM_v19"/>
+      <triangular vertex1="HtofScintCornerTessM_v18" vertex2="HtofScintCornerTessM_v21" vertex3="HtofScintCornerTessM_v13"/>
+      <triangular vertex1="HtofScintCornerTessM_v13" vertex2="HtofScintCornerTessM_v21" vertex3="HtofScintCornerTessM_v14"/>
+      <triangular vertex1="HtofScintCornerTessM_v20" vertex2="HtofScintCornerTessM_v21" vertex3="HtofScintCornerTessM_v19"/>
+      <triangular vertex1="HtofScintCornerTessM_v14" vertex2="HtofScintCornerTessM_v21" vertex3="HtofScintCornerTessM_v20"/>
+      <triangular vertex1="HtofScintCornerTessM_v17" vertex2="HtofScintCornerTessM_v21" vertex3="HtofScintCornerTessM_v18"/>
+      <triangular vertex1="HtofScintCornerTessM_v19" vertex2="HtofScintCornerTessM_v21" vertex3="HtofScintCornerTessM_v17"/>
+      <triangular vertex1="HtofScintCornerTessM_v12" vertex2="HtofScintCornerTessM_v22" vertex3="HtofScintCornerTessM_v13"/>
+      <triangular vertex1="HtofScintCornerTessM_v13" vertex2="HtofScintCornerTessM_v22" vertex3="HtofScintCornerTessM_v18"/>
+      <triangular vertex1="HtofScintCornerTessM_v15" vertex2="HtofScintCornerTessM_v23" vertex3="HtofScintCornerTessM_v12"/>
+      <triangular vertex1="HtofScintCornerTessM_v23" vertex2="HtofScintCornerTessM_v22" vertex3="HtofScintCornerTessM_v12"/>
+      <triangular vertex1="HtofScintCornerTessM_v18" vertex2="HtofScintCornerTessM_v9" vertex3="HtofScintCornerTessM_v16"/>
+      <triangular vertex1="HtofScintCornerTessM_v8" vertex2="HtofScintCornerTessM_v9" vertex3="HtofScintCornerTessM_v18"/>
+      <triangular vertex1="HtofScintCornerTessM_v4" vertex2="HtofScintCornerTessM_v5" vertex3="HtofScintCornerTessM_v23"/>
+      <triangular vertex1="HtofScintCornerTessM_v5" vertex2="HtofScintCornerTessM_v22" vertex3="HtofScintCornerTessM_v23"/>
+      <triangular vertex1="HtofScintCornerTessM_v23" vertex2="HtofScintCornerTessM_v15" vertex3="HtofScintCornerTessM_v14"/>
+      <triangular vertex1="HtofScintCornerTessM_v14" vertex2="HtofScintCornerTessM_v16" vertex3="HtofScintCornerTessM_v23"/>
+      <triangular vertex1="HtofScintCornerTessM_v4" vertex2="HtofScintCornerTessM_v16" vertex3="HtofScintCornerTessM_v9"/>
+      <triangular vertex1="HtofScintCornerTessM_v4" vertex2="HtofScintCornerTessM_v23" vertex3="HtofScintCornerTessM_v16"/>
+      <triangular vertex1="HtofScintCornerTessM_v3" vertex2="HtofScintCornerTessM_v4" vertex3="HtofScintCornerTessM_v9"/>
+      <triangular vertex1="HtofScintCornerTessM_v1" vertex2="HtofScintCornerTessM_v4" vertex3="HtofScintCornerTessM_v3"/>
+      <triangular vertex1="HtofScintCornerTessM_v22" vertex2="HtofScintCornerTessM_v5" vertex3="HtofScintCornerTessM_v18"/>
+      <triangular vertex1="HtofScintCornerTessM_v18" vertex2="HtofScintCornerTessM_v5" vertex3="HtofScintCornerTessM_v8"/>
+    </tessellated>
+    <box lunit="mm" name="HtofScint" x="68" y="800" z="10"/>
+    <union name="dummysolid">
+      <first ref="HtofScint"/>
+      <second ref="HtofLG_upper"/>
+      <position name="dummysolid_pos" unit="mm" x="0" y="450" z="0"/>
+      <rotation name="dummysolid_rot" unit="deg" x="90" y="0" z="180"/>
+    </union>
+    <union name="HtofSolid">
+      <first ref="dummysolid"/>
+      <second ref="HtofLG_lower"/>
+      <position name="HtofSolid_pos" unit="mm" x="0" y="-450" z="0"/>
+      <rotation name="HtofSolid_rot" unit="deg" x="-90" y="0" z="180"/>
+    </union>
+    <box lunit="mm" name="WorldSolid" x="4000" y="3000" z="8000"/>
+  </solids>
+
+  <structure>
+    <volume name="Bh2OuterSegmentLV">
+      <materialref ref="EJ232"/>
+      <solidref ref="Bh2OuterSegmentSolid"/>
+    </volume>
+    <volume name="Bh2InnerSegmentLV">
+      <materialref ref="EJ232"/>
+      <solidref ref="Bh2InnerSegmentSolid"/>
+    </volume>
+    <volume name="Bh2MotherLV">
+      <materialref ref="Air"/>
+      <solidref ref="Bh2MotherSolid"/>
+      <physvol name="Bh2SegmentPV">
+        <volumeref ref="Bh2OuterSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="-98" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="-84" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="2" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="-70" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="3" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="-56" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="4" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="-42" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="5" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="-28" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="6" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="-14" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="7" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+      </physvol>
+      <physvol copynumber="8" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="14" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="9" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="28" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="10" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="42" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="11" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="56" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="12" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="70" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="13" name="Bh2SegmentPV">
+        <volumeref ref="Bh2InnerSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="84" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="14" name="Bh2SegmentPV">
+        <volumeref ref="Bh2OuterSegmentLV"/>
+        <position name="Bh2SegmentPV_pos" unit="mm" x="98" y="0" z="0"/>
+      </physvol>
+    </volume>
+    <volume name="BacLV">
+      <materialref ref="AerogelBAC"/>
+      <solidref ref="BacSolid"/>
+    </volume>
+    <volume name="BacMotherLV">
+      <materialref ref="Air"/>
+      <solidref ref="BacMotherSolid"/>
+      <physvol name="BacPV">
+        <volumeref ref="BacLV"/>
+      </physvol>
+    </volume>
+    <volume name="KvcLV">
+      <materialref ref="QuartzKVC"/>
+      <solidref ref="KvcSolid"/>
+    </volume>
+    <volume name="KvcMotherLV">
+      <materialref ref="Air"/>
+      <solidref ref="KvcMotherSolid"/>
+      <physvol name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="-91" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1" name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="-65" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="2" name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="-39" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="3" name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="-13" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="4" name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="13" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="5" name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="39" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="6" name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="65" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="7" name="KvcPV">
+        <volumeref ref="KvcLV"/>
+        <position name="KvcPV_pos" unit="mm" x="91" y="0" z="0"/>
+      </physvol>
+    </volume>
+    <volume name="ShsMagnetLV">
+      <materialref ref="Iron"/>
+      <solidref ref="ShsMagnetSolid"/>
+    </volume>
+    <volume name="CoilSupLV">
+      <materialref ref="Iron"/>
+      <solidref ref="CoilSupSolid"/>
+    </volume>
+    <volume name="CoilLV">
+      <materialref ref="Copper"/>
+      <solidref ref="CoilSolid"/>
+    </volume>
+    <volume name="TargetKaptonLV">
+      <materialref ref="Kapton"/>
+      <solidref ref="TargetKapton"/>
+    </volume>
+    <volume name="TargetAlLV">
+      <materialref ref="Aluminum"/>
+      <solidref ref="TargetAl"/>
+    </volume>
+    <volume name="TargetMylarLV">
+      <materialref ref="Mylar"/>
+      <solidref ref="TargetMylar"/>
+    </volume>
+    <volume name="TargetGFRPLV">
+      <materialref ref="G10"/>
+      <solidref ref="TargetGFRP"/>
+    </volume>
+    <volume name="TargetG10TopLV">
+      <materialref ref="G10"/>
+      <solidref ref="TargetG10"/>
+    </volume>
+    <volume name="TargetG10BottomLV">
+      <materialref ref="G10"/>
+      <solidref ref="TargetG10"/>
+    </volume>
+    <volume name="TargetLV">
+      <materialref ref="LH2"/>
+      <solidref ref="TargetSolid"/>
+    </volume>
+    <volume name="TargetHolderWindowLV">
+      <materialref ref="P10"/>
+      <solidref ref="TargetHolderWindowSolid"/>
+    </volume>
+    <volume name="TargetHolderLV">
+      <materialref ref="G10"/>
+      <solidref ref="TargetholderSolid"/>
+      <physvol name="TargetHolderWindowPV">
+        <volumeref ref="TargetHolderWindowLV"/>
+        <position name="TargetHolderWindowPV_pos" unit="mm" x="0" y="0" z="-94.5"/>
+      </physvol>
+      <physvol copynumber="1" name="TargetHolderWindowPV">
+        <volumeref ref="TargetHolderWindowLV"/>
+        <position name="TargetHolderWindowPV_pos" unit="mm" x="0" y="0" z="-94.5"/>
+        <rotation name="TargetHolderWindowPV_rot" unit="deg" x="0" y="0" z="180"/>
+      </physvol>
+    </volume>
+    <volume name="GasVesselWindowLV">
+      <materialref ref="P10"/>
+      <solidref ref="GasVesselWindowSolid"/>
+    </volume>
+    <volume name="FieldCageLV">
+      <materialref ref="G10"/>
+      <solidref ref="FieldCageSolid"/>
+    </volume>
+    <volume name="TpcPadLV0">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid0"/>
+    </volume>
+    <volume name="TpcPadLV1">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid1"/>
+    </volume>
+    <volume name="TpcPadLV2">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid2"/>
+    </volume>
+    <volume name="TpcPadLV3">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid3"/>
+    </volume>
+    <volume name="TpcPadLV4">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid4"/>
+    </volume>
+    <volume name="TpcPadLV5">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid5"/>
+    </volume>
+    <volume name="TpcPadLV6">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid6"/>
+    </volume>
+    <volume name="TpcPadLV7">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid7"/>
+    </volume>
+    <volume name="TpcPadLV8">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid8"/>
+    </volume>
+    <volume name="TpcPadLV9">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid9"/>
+    </volume>
+    <volume name="TpcPadLV10">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid10"/>
+    </volume>
+    <volume name="TpcPadLV11">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid11"/>
+    </volume>
+    <volume name="TpcPadLV12">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid12"/>
+    </volume>
+    <volume name="TpcPadLV13">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid13"/>
+    </volume>
+    <volume name="TpcPadLV14">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid14"/>
+    </volume>
+    <volume name="TpcPadLV15">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid15"/>
+    </volume>
+    <volume name="TpcPadLV16">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid16"/>
+    </volume>
+    <volume name="TpcPadLV17">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid17"/>
+    </volume>
+    <volume name="TpcPadLV18">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid18"/>
+    </volume>
+    <volume name="TpcPadLV19">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid19"/>
+    </volume>
+    <volume name="TpcPadLV20">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid20"/>
+    </volume>
+    <volume name="TpcPadLV21">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid21"/>
+    </volume>
+    <volume name="TpcPadLV22">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid22"/>
+    </volume>
+    <volume name="TpcPadLV23">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid23"/>
+    </volume>
+    <volume name="TpcPadLV24">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid24"/>
+    </volume>
+    <volume name="TpcPadLV25">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid25"/>
+    </volume>
+    <volume name="TpcPadLV26">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid26"/>
+    </volume>
+    <volume name="TpcPadLV27">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid27"/>
+    </volume>
+    <volume name="TpcPadLV28">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid28"/>
+    </volume>
+    <volume name="TpcPadLV29">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid29"/>
+    </volume>
+    <volume name="TpcPadLV30">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid30"/>
+    </volume>
+    <volume name="TpcPadLV31">
+      <materialref ref="P10"/>
+      <solidref ref="TpcPadSolid31"/>
+    </volume>
+    <volume name="DeadLV">
+      <materialref ref="P10"/>
+      <solidref ref="DeadSolid"/>
+    </volume>
+    <volume name="TpcP10LV">
+      <materialref ref="P10"/>
+      <solidref ref="TpcP10Solid"/>
+      <physvol name="FieldCagePV">
+        <volumeref ref="FieldCageLV"/>
+      </physvol>
+      <physvol name="TpcPadPV0">
+        <volumeref ref="TpcPadLV0"/>
+        <position name="TpcPadPV0_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="1" name="TpcPadPV1">
+        <volumeref ref="TpcPadLV1"/>
+        <position name="TpcPadPV1_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="2" name="TpcPadPV2">
+        <volumeref ref="TpcPadLV2"/>
+        <position name="TpcPadPV2_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="3" name="TpcPadPV3">
+        <volumeref ref="TpcPadLV3"/>
+        <position name="TpcPadPV3_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="4" name="TpcPadPV4">
+        <volumeref ref="TpcPadLV4"/>
+        <position name="TpcPadPV4_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="5" name="TpcPadPV5">
+        <volumeref ref="TpcPadLV5"/>
+        <position name="TpcPadPV5_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="6" name="TpcPadPV6">
+        <volumeref ref="TpcPadLV6"/>
+        <position name="TpcPadPV6_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="7" name="TpcPadPV7">
+        <volumeref ref="TpcPadLV7"/>
+        <position name="TpcPadPV7_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="8" name="TpcPadPV8">
+        <volumeref ref="TpcPadLV8"/>
+        <position name="TpcPadPV8_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="9" name="TpcPadPV9">
+        <volumeref ref="TpcPadLV9"/>
+        <position name="TpcPadPV9_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="10" name="TpcPadPV10">
+        <volumeref ref="TpcPadLV10"/>
+        <position name="TpcPadPV10_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="11" name="TpcPadPV11">
+        <volumeref ref="TpcPadLV11"/>
+        <position name="TpcPadPV11_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="12" name="TpcPadPV12">
+        <volumeref ref="TpcPadLV12"/>
+        <position name="TpcPadPV12_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="13" name="TpcPadPV13">
+        <volumeref ref="TpcPadLV13"/>
+        <position name="TpcPadPV13_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="14" name="TpcPadPV14">
+        <volumeref ref="TpcPadLV14"/>
+        <position name="TpcPadPV14_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="15" name="TpcPadPV15">
+        <volumeref ref="TpcPadLV15"/>
+        <position name="TpcPadPV15_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="16" name="TpcPadPV16">
+        <volumeref ref="TpcPadLV16"/>
+        <position name="TpcPadPV16_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="17" name="TpcPadPV17">
+        <volumeref ref="TpcPadLV17"/>
+        <position name="TpcPadPV17_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="18" name="TpcPadPV18">
+        <volumeref ref="TpcPadLV18"/>
+        <position name="TpcPadPV18_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="19" name="TpcPadPV19">
+        <volumeref ref="TpcPadLV19"/>
+        <position name="TpcPadPV19_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="20" name="TpcPadPV20">
+        <volumeref ref="TpcPadLV20"/>
+        <position name="TpcPadPV20_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="21" name="TpcPadPV21">
+        <volumeref ref="TpcPadLV21"/>
+        <position name="TpcPadPV21_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="22" name="TpcPadPV22">
+        <volumeref ref="TpcPadLV22"/>
+        <position name="TpcPadPV22_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="23" name="TpcPadPV23">
+        <volumeref ref="TpcPadLV23"/>
+        <position name="TpcPadPV23_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="24" name="TpcPadPV24">
+        <volumeref ref="TpcPadLV24"/>
+        <position name="TpcPadPV24_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="25" name="TpcPadPV25">
+        <volumeref ref="TpcPadLV25"/>
+        <position name="TpcPadPV25_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="26" name="TpcPadPV26">
+        <volumeref ref="TpcPadLV26"/>
+        <position name="TpcPadPV26_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="27" name="TpcPadPV27">
+        <volumeref ref="TpcPadLV27"/>
+        <position name="TpcPadPV27_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="28" name="TpcPadPV28">
+        <volumeref ref="TpcPadLV28"/>
+        <position name="TpcPadPV28_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="29" name="TpcPadPV29">
+        <volumeref ref="TpcPadLV29"/>
+        <position name="TpcPadPV29_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="30" name="TpcPadPV30">
+        <volumeref ref="TpcPadLV30"/>
+        <position name="TpcPadPV30_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol copynumber="31" name="TpcPadPV31">
+        <volumeref ref="TpcPadLV31"/>
+        <position name="TpcPadPV31_pos" unit="mm" x="0" y="143" z="0"/>
+      </physvol>
+      <physvol name="DeadPV1">
+        <volumeref ref="DeadLV"/>
+        <position name="DeadPV1_pos" unit="mm" x="0" y="0" z="-300.1"/>
+        <rotation name="DeadPV1_rot" unit="deg" x="0" y="0" z="45"/>
+      </physvol>
+      <physvol copynumber="1" name="DeadPV2">
+        <volumeref ref="DeadLV"/>
+        <position name="DeadPV2_pos" unit="mm" x="0" y="0" z="-300.1"/>
+        <rotation name="DeadPV2_rot" unit="deg" x="0" y="0" z="-45"/>
+      </physvol>
+    </volume>
+    <volume name="TpcGasVesselLV">
+      <materialref ref="Aluminum"/>
+      <solidref ref="TpcGasVesselSolid"/>
+      <physvol name="TargetHolderPV">
+        <volumeref ref="TargetHolderLV"/>
+        <position name="TargetHolderPV_pos" unit="mm" x="0" y="143" z="94.5"/>
+      </physvol>
+      <physvol name="GasVesselWindowPV0">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV0_pos" unit="mm" x="-227.688383542068" y="227.688383542068" z="0"/>
+        <rotation name="GasVesselWindowPV0_rot" unit="deg" x="90" y="45" z="0"/>
+      </physvol>
+      <physvol copynumber="1" name="GasVesselWindowPV1">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV1_pos" unit="mm" x="-322" y="5.6843418860808e-14" z="0"/>
+        <rotation name="GasVesselWindowPV1_rot" unit="deg" x="90" y="90" z="0"/>
+      </physvol>
+      <physvol copynumber="2" name="GasVesselWindowPV2">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV2_pos" unit="mm" x="-227.688383542068" y="-227.688383542068" z="0"/>
+        <rotation name="GasVesselWindowPV2_rot" unit="deg" x="-90" y="45" z="180"/>
+      </physvol>
+      <physvol copynumber="3" name="GasVesselWindowPV3">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV3_pos" unit="mm" x="-8.5265128291212e-14" y="-322" z="0"/>
+        <rotation name="GasVesselWindowPV3_rot" unit="deg" x="-90" y="0" z="180"/>
+      </physvol>
+      <physvol copynumber="4" name="GasVesselWindowPV4">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV4_pos" unit="mm" x="227.688383542068" y="-227.688383542068" z="0"/>
+        <rotation name="GasVesselWindowPV4_rot" unit="deg" x="-90" y="-45" z="180"/>
+      </physvol>
+      <physvol copynumber="5" name="GasVesselWindowPV5">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV5_pos" unit="mm" x="322" y="-1.13686837721616e-13" z="0"/>
+        <rotation name="GasVesselWindowPV5_rot" unit="deg" x="90" y="-90" z="0"/>
+      </physvol>
+      <physvol copynumber="6" name="GasVesselWindowPV6">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV6_pos" unit="mm" x="227.688383542068" y="227.688383542068" z="0"/>
+        <rotation name="GasVesselWindowPV6_rot" unit="deg" x="90" y="-45" z="0"/>
+      </physvol>
+      <physvol copynumber="7" name="GasVesselWindowPV7">
+        <volumeref ref="GasVesselWindowLV"/>
+        <position name="GasVesselWindowPV7_pos" unit="mm" x="1.70530256582424e-13" y="322" z="0"/>
+        <rotation name="GasVesselWindowPV7_rot" unit="deg" x="90" y="-1.40334185970698e-14" z="0"/>
+      </physvol>
+      <physvol copynumber="1000" name="TpcP10PV">
+        <volumeref ref="TpcP10LV"/>
+      </physvol>
+    </volume>
+    <volume name="HtofCornerPLV">
+      <materialref ref="Scintillator"/>
+      <solidref ref="HtofScintCornerTessP"/>
+    </volume>
+    <volume name="HtofUpperLV">
+      <materialref ref="Scintillator"/>
+      <solidref ref="HtofSolid_upper"/>
+    </volume>
+    <volume name="HtofLowerLV">
+      <materialref ref="Scintillator"/>
+      <solidref ref="HtofSolid_lower"/>
+    </volume>
+    <volume name="HtofCornerMLV">
+      <materialref ref="Scintillator"/>
+      <solidref ref="HtofScintCornerTessM"/>
+    </volume>
+    <volume name="HtofLV">
+      <materialref ref="Scintillator"/>
+      <solidref ref="HtofSolid"/>
+    </volume>
+    <volume name="World">
+      <materialref ref="Air"/>
+      <solidref ref="WorldSolid"/>
+      <physvol name="Bh2MotherPV">
+        <volumeref ref="Bh2MotherLV"/>
+        <position name="Bh2MotherPV_pos" unit="mm" x="0" y="0" z="-595.7"/>
+      </physvol>
+      <physvol name="BacMotherPV">
+        <volumeref ref="BacMotherLV"/>
+        <position name="BacMotherPV_pos" unit="mm" x="-17.25" y="0" z="-498.3"/>
+      </physvol>
+      <physvol name="KvcMotherPV">
+        <volumeref ref="KvcMotherLV"/>
+        <position name="KvcMotherPV_pos" unit="mm" x="216.78" y="0" z="610.55"/>
+      </physvol>
+      <physvol name="ShsMagnetPV">
+        <volumeref ref="ShsMagnetLV"/>
+        <rotation name="ShsMagnetPV_rot" unit="deg" x="-90" y="0" z="0"/>
+      </physvol>
+      <physvol name="CoilSupUpPV">
+        <volumeref ref="CoilSupLV"/>
+        <position name="CoilSupUpPV_pos" unit="mm" x="0" y="250" z="0"/>
+        <rotation name="CoilSupUpPV_rot" unit="deg" x="-90" y="0" z="0"/>
+      </physvol>
+      <physvol name="CoilSupDwPV">
+        <volumeref ref="CoilSupLV"/>
+        <position name="CoilSupDwPV_pos" unit="mm" x="0" y="-250" z="0"/>
+        <rotation name="CoilSupDwPV_rot" unit="deg" x="-90" y="0" z="0"/>
+      </physvol>
+      <physvol name="CoilUpPV">
+        <volumeref ref="CoilLV"/>
+        <position name="CoilUpPV_pos" unit="mm" x="0" y="250" z="0"/>
+        <rotation name="CoilUpPV_rot" unit="deg" x="-90" y="0" z="0"/>
+      </physvol>
+      <physvol name="CoilDwPV">
+        <volumeref ref="CoilLV"/>
+        <position name="CoilDwPV_pos" unit="mm" x="0" y="-250" z="0"/>
+        <rotation name="CoilDwPV_rot" unit="deg" x="-90" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1001" name="TargetKaptonPV">
+        <volumeref ref="TargetKaptonLV"/>
+        <position name="TargetKaptonPV_pos" unit="mm" x="0" y="0" z="-143"/>
+        <rotation name="TargetKaptonPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1002" name="TargetAlPV">
+        <volumeref ref="TargetAlLV"/>
+        <position name="TargetAlPV_pos" unit="mm" x="0" y="0" z="-143"/>
+        <rotation name="TargetAlPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1003" name="TargetMylarPV">
+        <volumeref ref="TargetMylarLV"/>
+        <position name="TargetMylarPV_pos" unit="mm" x="0" y="0" z="-143"/>
+        <rotation name="TargetMylarPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1004" name="TargetGFRPPV">
+        <volumeref ref="TargetGFRPLV"/>
+        <position name="TargetGFRPPV_pos" unit="mm" x="0" y="0" z="-143"/>
+        <rotation name="TargetGFRPPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1005" name="TargetG10TopPV">
+        <volumeref ref="TargetG10TopLV"/>
+        <position name="TargetG10TopPV_pos" unit="mm" x="0" y="56" z="-143"/>
+        <rotation name="TargetG10TopPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1006" name="TargetG10BottomPV">
+        <volumeref ref="TargetG10BottomLV"/>
+        <position name="TargetG10BottomPV_pos" unit="mm" x="0" y="-56" z="-143"/>
+        <rotation name="TargetG10BottomPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol copynumber="1000" name="TargetPV">
+        <volumeref ref="TargetLV"/>
+        <position name="TargetPV_pos" unit="mm" x="0" y="0" z="-143"/>
+        <rotation name="TargetPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol name="TpcGasVesselPV">
+        <volumeref ref="TpcGasVesselLV"/>
+        <rotation name="TpcGasVesselPV_rot" unit="deg" x="90" y="0" z="0"/>
+      </physvol>
+      <physvol name="HtofPV0">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV0_pos" unit="mm" x="102" y="12" z="-337"/>
+      </physvol>
+      <physvol copynumber="1" name="HtofPV1">
+        <volumeref ref="HtofUpperLV"/>
+        <position name="HtofPV1_pos" unit="mm" x="34" y="240" z="-337"/>
+      </physvol>
+      <physvol copynumber="2" name="HtofPV2">
+        <volumeref ref="HtofLowerLV"/>
+        <position name="HtofPV2_pos" unit="mm" x="34" y="-216" z="-337"/>
+      </physvol>
+      <physvol copynumber="3" name="HtofPV3">
+        <volumeref ref="HtofUpperLV"/>
+        <position name="HtofPV3_pos" unit="mm" x="-34" y="240" z="-337"/>
+      </physvol>
+      <physvol copynumber="4" name="HtofPV4">
+        <volumeref ref="HtofLowerLV"/>
+        <position name="HtofPV4_pos" unit="mm" x="-34" y="-216" z="-337"/>
+      </physvol>
+      <physvol copynumber="5" name="HtofPV5">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV5_pos" unit="mm" x="-102" y="12" z="-337"/>
+      </physvol>
+      <physvol copynumber="6" name="HtofPV6">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV6_pos" unit="mm" x="-166.170093578839" y="12" z="-310.419876940894"/>
+        <rotation name="HtofPV6_rot" unit="deg" x="0" y="-45" z="0"/>
+      </physvol>
+      <physvol copynumber="7" name="HtofPV7">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV7_pos" unit="mm" x="-214.253354699524" y="12" z="-262.336615820209"/>
+        <rotation name="HtofPV7_rot" unit="deg" x="0" y="-45" z="0"/>
+      </physvol>
+      <physvol copynumber="8" name="HtofPV8">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV8_pos" unit="mm" x="-262.336615820209" y="12" z="-214.253354699524"/>
+        <rotation name="HtofPV8_rot" unit="deg" x="0" y="-45" z="0"/>
+      </physvol>
+      <physvol copynumber="9" name="HtofPV9">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV9_pos" unit="mm" x="-310.419876940894" y="12" z="-166.170093578839"/>
+        <rotation name="HtofPV9_rot" unit="deg" x="0" y="-45" z="0"/>
+      </physvol>
+      <physvol copynumber="10" name="HtofPV10">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV10_pos" unit="mm" x="-337" y="12" z="-102"/>
+        <rotation name="HtofPV10_rot" unit="deg" x="0" y="-90" z="0"/>
+      </physvol>
+      <physvol copynumber="11" name="HtofPV11">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV11_pos" unit="mm" x="-337" y="12" z="-34"/>
+        <rotation name="HtofPV11_rot" unit="deg" x="0" y="-90" z="0"/>
+      </physvol>
+      <physvol copynumber="12" name="HtofPV12">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV12_pos" unit="mm" x="-337" y="12" z="34"/>
+        <rotation name="HtofPV12_rot" unit="deg" x="0" y="-90" z="0"/>
+      </physvol>
+      <physvol copynumber="13" name="HtofPV13">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV13_pos" unit="mm" x="-337" y="12" z="102"/>
+        <rotation name="HtofPV13_rot" unit="deg" x="0" y="-90" z="0"/>
+      </physvol>
+      <physvol copynumber="14" name="HtofPV14">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV14_pos" unit="mm" x="-310.419876940894" y="12" z="166.170093578839"/>
+        <rotation name="HtofPV14_rot" unit="deg" x="180" y="-45" z="180"/>
+      </physvol>
+      <physvol copynumber="15" name="HtofPV15">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV15_pos" unit="mm" x="-262.336615820209" y="12" z="214.253354699524"/>
+        <rotation name="HtofPV15_rot" unit="deg" x="180" y="-45" z="180"/>
+      </physvol>
+      <physvol copynumber="16" name="HtofPV16">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV16_pos" unit="mm" x="-214.253354699524" y="12" z="262.336615820209"/>
+        <rotation name="HtofPV16_rot" unit="deg" x="180" y="-45" z="180"/>
+      </physvol>
+      <physvol copynumber="17" name="HtofPV17">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV17_pos" unit="mm" x="-166.170093578839" y="12" z="310.419876940894"/>
+        <rotation name="HtofPV17_rot" unit="deg" x="180" y="-45" z="180"/>
+      </physvol>
+      <physvol copynumber="18" name="HtofPV18">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV18_pos" unit="mm" x="-102" y="12" z="337"/>
+        <rotation name="HtofPV18_rot" unit="deg" x="180" y="0" z="180"/>
+      </physvol>
+      <physvol copynumber="19" name="HtofPV19">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV19_pos" unit="mm" x="-34" y="12" z="337"/>
+        <rotation name="HtofPV19_rot" unit="deg" x="180" y="0" z="180"/>
+      </physvol>
+      <physvol copynumber="20" name="HtofPV20">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV20_pos" unit="mm" x="34" y="12" z="337"/>
+        <rotation name="HtofPV20_rot" unit="deg" x="180" y="0" z="180"/>
+      </physvol>
+      <physvol copynumber="21" name="HtofPV21">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV21_pos" unit="mm" x="102" y="12" z="337"/>
+        <rotation name="HtofPV21_rot" unit="deg" x="180" y="0" z="180"/>
+      </physvol>
+      <physvol copynumber="22" name="HtofPV22">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV22_pos" unit="mm" x="166.170093578839" y="12" z="310.419876940894"/>
+        <rotation name="HtofPV22_rot" unit="deg" x="180" y="45" z="180"/>
+      </physvol>
+      <physvol copynumber="23" name="HtofPV23">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV23_pos" unit="mm" x="214.253354699524" y="12" z="262.336615820209"/>
+        <rotation name="HtofPV23_rot" unit="deg" x="180" y="45" z="180"/>
+      </physvol>
+      <physvol copynumber="24" name="HtofPV24">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV24_pos" unit="mm" x="262.336615820209" y="12" z="214.253354699524"/>
+        <rotation name="HtofPV24_rot" unit="deg" x="180" y="45" z="180"/>
+      </physvol>
+      <physvol copynumber="25" name="HtofPV25">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV25_pos" unit="mm" x="310.419876940894" y="12" z="166.170093578839"/>
+        <rotation name="HtofPV25_rot" unit="deg" x="180" y="45" z="180"/>
+      </physvol>
+      <physvol copynumber="26" name="HtofPV26">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV26_pos" unit="mm" x="337" y="12" z="102"/>
+        <rotation name="HtofPV26_rot" unit="deg" x="0" y="90" z="0"/>
+      </physvol>
+      <physvol copynumber="27" name="HtofPV27">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV27_pos" unit="mm" x="337" y="12" z="34.0000000000001"/>
+        <rotation name="HtofPV27_rot" unit="deg" x="0" y="90" z="0"/>
+      </physvol>
+      <physvol copynumber="28" name="HtofPV28">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV28_pos" unit="mm" x="337" y="12" z="-33.9999999999999"/>
+        <rotation name="HtofPV28_rot" unit="deg" x="0" y="90" z="0"/>
+      </physvol>
+      <physvol copynumber="29" name="HtofPV29">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV29_pos" unit="mm" x="337" y="12" z="-102"/>
+        <rotation name="HtofPV29_rot" unit="deg" x="0" y="90" z="0"/>
+      </physvol>
+      <physvol copynumber="30" name="HtofPV30">
+        <volumeref ref="HtofCornerPLV"/>
+        <position name="HtofPV30_pos" unit="mm" x="310.419876940894" y="12" z="-166.170093578839"/>
+        <rotation name="HtofPV30_rot" unit="deg" x="0" y="45" z="0"/>
+      </physvol>
+      <physvol copynumber="31" name="HtofPV31">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV31_pos" unit="mm" x="262.336615820209" y="12" z="-214.253354699524"/>
+        <rotation name="HtofPV31_rot" unit="deg" x="0" y="45" z="0"/>
+      </physvol>
+      <physvol copynumber="32" name="HtofPV32">
+        <volumeref ref="HtofLV"/>
+        <position name="HtofPV32_pos" unit="mm" x="214.253354699524" y="12" z="-262.336615820209"/>
+        <rotation name="HtofPV32_rot" unit="deg" x="0" y="45" z="0"/>
+      </physvol>
+      <physvol copynumber="33" name="HtofPV33">
+        <volumeref ref="HtofCornerMLV"/>
+        <position name="HtofPV33_pos" unit="mm" x="166.170093578839" y="12" z="-310.419876940894"/>
+        <rotation name="HtofPV33_rot" unit="deg" x="0" y="45" z="0"/>
+      </physvol>
+    </volume>
+  </structure>
+
+  <setup name="Default" version="1.0">
+    <world ref="World"/>
+  </setup>
+
+</gdml>

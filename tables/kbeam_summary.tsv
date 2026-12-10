@@ -1,0 +1,8 @@
+# kbeam-run-table.py: sums over the E72Physics runs (Beam / KBeam runs not included); KBeam (scaler) and DAQ_eff (KBeam weighted) over runs with a scaler; base, N_K, N_K_sel over runs with N_K
+beamtime	mom	target	type	runs	runs_with_N_K	KBeam	DAQ_eff	base	N_K	N_K_sel
+2025Nov	715	LH2	E72Physics	63	63	6.6779e+08	0.8188	5.4681e+08	4.6546e+08	4.3500e+08
+2025Nov	735	LH2	E72Physics	139	139	1.3212e+09	0.7521	9.9365e+08	8.7931e+08	8.0899e+08
+2025Nov	755	LH2	E72Physics	46	46	5.8116e+08	0.7964	4.6282e+08	4.1950e+08	3.9392e+08
+2026Apr	735	LH2	E72Physics	7	7	6.7287e+07	0.7801	5.2565e+07	4.0035e+07	3.6430e+07
+2026Nov	735	LH2	E72Physics	24	10	4.7879e+07	0.8361	8.6408e+07	7.4759e+07	6.8598e+07
+2026Nov	735	empty	E72Physics	15	13	9.4765e+07	0.8629	9.2159e+07	8.0220e+07	7.5205e+07

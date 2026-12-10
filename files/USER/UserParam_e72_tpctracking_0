@@ -1,0 +1,128 @@
+#
+#	UserParam_e72_tpctracking_0
+#
+
+
+#______________________________________________________________________________
+
+###	TPC
+MinLayerTPC	5
+BeamThroughTPC 		0
+ExclusiveTracking 	0
+
+###	TPCHit
+BaselineCorrectionTPC	1
+MaxMultiHitTPC	2000
+MinDeTPC	20
+MinCDeTPC	50
+MinRmsTPC	10
+MinBaseRmsTPC	10
+TimeBucketTPC	15	150
+NumOfTimeBucket	170
+
+### TPC Clustering cut
+NoiseOffClusterTPC 1 #turn off noise pad : 1 turn on : 0
+MaxYDifClusterTPC 10
+MinClusterDeTPC 50
+MinClusterSizeTPC 1
+
+### TPC Hough Window cut
+MaxHoughWindow 10
+MaxHoughWindowY 10
+
+VertexScanRange 200
+
+### TPC resolution parameter
+### at 1T
+TPC_Dt 0.18
+### at 0T
+#TPC_Dt 0.57
+### HIMAC val
+TPC_sigma0 0.204
+### tmp val
+#TPC_sigma0 0.7
+### TPC Momentum resolution scale
+MomResScale 1.35
+dZResScale 1.5
+PhiResScale 1
+
+#______________________________________________________________________________
+#	HodoTDC	min	max
+BHT_TDC		1409178	1433453
+BHT_TDC_Pi	1409178	1422176
+BHT_TDC_K	1422176	1433453
+T0_TDC		1200000	1250000
+BH2_TDC		718409	730411
+BAC_TDC		700066	718849
+HTOF_TDC	701362	721241
+KVC_TDC		680431	703503
+T1_TDC		694334	705805
+CVC_TDC		1000000	2000000
+SAC3_TDC	300000	700000
+SFV_TDC		1000000	2000000
+COBO_TDC	1500000	1650000
+
+#______________________________________________________________________________
+#	HodoAna
+BHT_Time	-15	5
+T0_Time		-5	5
+T1_Time		-5	5
+CVC_Time	-5	25
+CVC_TimeDiff	-1	1
+BTOF		-15	5
+FTOF		-5	25
+
+
+MaxClusterSizeBHT	2
+MaxClusterSizeT0	1
+MaxClusterSizeBH2	1
+MaxClusterSizeBAC	1
+MaxClusterSizeHTOF	1
+MaxClusterSizeKVC	1
+MaxClusterSizeT1	1
+MaxClusterSizeCVC	1
+MaxClusterSizeSAC3	1
+MaxClusterSizeSFV	1
+MaxClusterSizeCOBO	1
+MaxTimeDiffBHT		10
+MaxTimeDiffT0		-1
+MaxTimeDiffBH2		-1
+MaxTimeDiffBAC		-1
+MaxTimeDiffHTOF		-1
+MaxTimeDiffKVC		-1
+MaxTimeDiffT1		-1
+MaxTimeDiffCVC		-1
+MaxTimeDiffSAC3		-1
+MaxTimeDiffSFV		-1
+MaxTimeDiffCOBO		-1
+
+#______________________________________________________________________________
+#	DCTDC	min	max
+BLC1a_TDC	1000	1500
+BLC1b_TDC	1000	1500
+BLC2a_TDC	1000	1500
+BLC2b_TDC	1000	1500
+BPC1_TDC	1000	1500
+BPC2_TDC	1000	1500
+
+#	DCTOT	min	max	(channel)
+BLC1a_TOT	60	2000
+BLC1b_TOT	60	2000
+BLC2a_TOT	60	2000
+BLC2b_TOT	60	2000
+BPC1_TOT	100	2000
+BPC2_TOT	40	2000
+VFT_TOT	10	2000
+
+#	DriftTime	min	max	(ns)
+BLC1a_DT	-50	400
+BLC1b_DT	-50	250
+BLC2a_DT	-50	250
+BLC2b_DT	-50	150
+BPC1_DT		-50	150
+BPC2_DT		-50	200
+VFT_DT		-50	200
+
+#	Tracking
+MinLayerBcIn	14
+MinLayerBcOut	14
