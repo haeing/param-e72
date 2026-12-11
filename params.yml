@@ -19,10 +19,11 @@ HDPRM:        # one file per run (e72-calibration/hodo-param/make-hodo-run-param
               # HTOF ADC/TDC per beam time (hodo-htof), BH2/BAC/others from HodoParam_tpchit_test; HS-off runs 2581-2596
               # have no hodo-btof BHT offsets (tpchit_test BHT rows). Before: HodoParam_tpchit_test for all runs.
   - {runs: "all", file: "HDPRM/HodoParam_e72_run{run:05d}"}
-HDPHC:        # per beam time (run ranges of CMAP): BHT/BH2 walk HodoPHCParam_bh2walk (hodo-btof) + HTOF walk (hodo-htof). Before: HodoPHCParam_02293
+HDPHC:        # per beam time (run ranges of CMAP): BHT/BH2 walk HodoPHCParam_bh2walk (hodo-btof) + HTOF walk (hodo-htof)
   - {runs: "1916-3044", file: HDPHC/HodoPHCParam_e72_run01916_03044}   # 2025 Nov
   - {runs: "3642-4112", file: HDPHC/HodoPHCParam_e72_run03642_04112}   # 2026 Apr
-  - {runs: "4292-5000", file: HDPHC/HodoPHCParam_e72_run04292_05000}   # 2026 Nov
+  - {runs: "4292-4540", file: HDPHC/HodoPHCParam_e72_run04292_04540}   # 2026 Nov, HTOF split at 4541 (hodo-htof)
+  - {runs: "4541-5000", file: HDPHC/HodoPHCParam_e72_run04541_05000}   # 2026 Nov
 DCGEO:
   - {runs: "all", file: DCGEO/DCGeomParam_run03773}
 DCTDC:
