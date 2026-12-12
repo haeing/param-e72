@@ -1,9 +1,9 @@
 # Trigger names of the E72 DAQ (HUL trigger, scaler names). Per-run counts and prescale factors: tables/scaler.tsv.
 # definition column: only what is established in the analyses so far; TODO = to be filled from the DAQ/trigger documentation.
 trigger	scaler_raw	scaler_ps	trigger_flag_seg	definition	notes
-TRIG-A	TRIG-A	TRIG-A-PS	16	TODO (physics trigger)	K-beam-only runs 2448, 4323, 4325: the DAQ took only the K-beam trigger in TRIG-A-PS (seg 16)
-TRIG-B	TRIG-B	TRIG-B-PS	17 (assumed)	TODO (physics trigger)	
-TRIG-C	TRIG-C	TRIG-C-PS	18	beam trigger without BAC veto (pion sample, kbeam BAC in-time peak)	PS 800 (22xx-23xx), 200 (from ~2370)
-TRIG-D	TRIG-D	TRIG-D-PS	19	K-beam trigger (TRIG-D raw = K-Beam scaler)	PS 3000 early 2025 Nov, 600 later and in 2026 Apr/Nov; before run 2454 seg 19 is not TRIG-D-PS (use scaler + nearby-period f_K)
+TRIG-A	TRIG-A	TRIG-A-PS	16	KBeam x /KVC x HTOF Mp2 (physics trigger; DAQ comment "Mp2"); HTOF seg 6 taken out of Mp2 up to 2347, seg 1 and 6 from 2349 to the end of 2026 Nov (1-origin; 0-origin seg 5 / 0 and 5), also in the Mp2 of TRIG-C	K-beam-only runs 2448, 4323, 4325: the DAQ took only the K-beam trigger in TRIG-A-PS (seg 16)
+TRIG-B	TRIG-B	TRIG-B-PS	17 (assumed)	KBeam x /KVC x HTOF forward = TRIG-A with the HTOF condition replaced by HTOF seg 10-30 (1-origin; 0-origin 9-29) (physics trigger; DAQ comment "Fwd")	
+TRIG-C	TRIG-C	TRIG-C-PS	18	Beam x /KVC x HTOF Mp2, no BAC veto (pion sample, kbeam BAC in-time peak)	Beam x /KVC x Mp2; PS 800 (2263-2370), 300 (2372), 200 (from 2373; scaler, the DAQ comment of 2373 says 300); the DAQ comment is stale in 2423-2453 (lists x1/800 and no D; scaler: C 1/200, D 1/600)
+TRIG-D	TRIG-D	TRIG-D-PS	19	Beam x1/3000 until 2292 (2263-2292); none in 2295-2370; KBeam x1/600 from 2372 (K-beam trigger, TRIG-D raw = K-Beam scaler)	2295-2302: no TRIG-D-PS event although the DAQ comment still lists Beam x1/3000; 2303-2370: removed from the comment too. Kbeam table: before run 2454 seg 19 is not used (scaler + nearby-period f_K)
 TRIG-E	TRIG-E	TRIG-E-PS		pi-beam (TRIG-E raw = Pi-Beam scaler)	not recorded (PS-E empty)
 TRIG-F	TRIG-F	TRIG-F-PS		K-beam (TRIG-F raw = K-Beam scaler)	not recorded

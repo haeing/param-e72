@@ -2,3 +2,5 @@
 conf/
 # large binary; checksum in files/MANIFEST.sha256
 files/FLDMAP/
+# HUL142 dump trees (4.4 GB, symlinks to data/JPARC2025Nov_root/hul142-dump)
+files/HUL142DUMP/

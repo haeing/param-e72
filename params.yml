@@ -24,8 +24,46 @@ HDPHC:        # per beam time (run ranges of CMAP): BHT/BH2 walk HodoPHCParam_bh
   - {runs: "3642-4112", file: HDPHC/HodoPHCParam_e72_run03642_04112}   # 2026 Apr
   - {runs: "4292-4540", file: HDPHC/HodoPHCParam_e72_run04292_04540}   # 2026 Nov, HTOF split at 4541 (hodo-htof)
   - {runs: "4541-5000", file: HDPHC/HodoPHCParam_e72_run04541_05000}   # 2026 Nov
+HUL142SHIFT:  # runs with the HUL142 (BHT) event shift, src/RawData.cc: shift k events, hits from HUL142DUMP (bin/Hul142Dump)
+  - {runs: "all", omit: true}
+  - {runs: "2263-2263", value: "1"}
+  - {runs: "2264-2264", value: "1"}
+  - {runs: "2266-2266", value: "9"}
+  - {runs: "2267-2267", value: "21"}
+  - {runs: "2268-2268", value: "21"}
+  - {runs: "2272-2272", value: "9"}
+  - {runs: "2323-2323", value: "8"}
+  - {runs: "2324-2324", value: "8"}
+  - {runs: "2343-2343", value: "4"}
+  - {runs: "2346-2346", value: "6"}
+  - {runs: "2376-2376", value: "4"}
+HUL142DUMP:
+  - {runs: "all", omit: true}
+  - {runs: "2263-2263", file: HUL142DUMP/run02263_Hul142Dump.root}
+  - {runs: "2264-2264", file: HUL142DUMP/run02264_Hul142Dump.root}
+  - {runs: "2266-2266", file: HUL142DUMP/run02266_Hul142Dump.root}
+  - {runs: "2267-2267", file: HUL142DUMP/run02267_Hul142Dump.root}
+  - {runs: "2268-2268", file: HUL142DUMP/run02268_Hul142Dump.root}
+  - {runs: "2272-2272", file: HUL142DUMP/run02272_Hul142Dump.root}
+  - {runs: "2323-2323", file: HUL142DUMP/run02323_Hul142Dump.root}
+  - {runs: "2324-2324", file: HUL142DUMP/run02324_Hul142Dump.root}
+  - {runs: "2343-2343", file: HUL142DUMP/run02343_Hul142Dump.root}
+  - {runs: "2346-2346", file: HUL142DUMP/run02346_Hul142Dump.root}
+  - {runs: "2376-2376", file: HUL142DUMP/run02376_Hul142Dump.root}
 DCGEO:
-  - {runs: "all", file: DCGEO/DCGeomParam_run03773}
+  - {runs: "1916-2278", file: DCGEO/DCGeomParam_e72_run01916_02278}
+  - {runs: "2279-2608", file: DCGEO/DCGeomParam_e72_run02279_02608}
+  - {runs: "2609-2707", file: DCGEO/DCGeomParam_e72_run02609_02707}
+  - {runs: "2708-2773", file: DCGEO/DCGeomParam_e72_run02708_02773}
+  - {runs: "2774-3771", file: DCGEO/DCGeomParam_e72_run02774_03771}
+  - {runs: "3772-4322", file: DCGEO/DCGeomParam_e72_run03772_04322}
+  - {runs: "4323-4359", file: DCGEO/DCGeomParam_e72_run04323_04359}
+  - {runs: "4360-4386", file: DCGEO/DCGeomParam_e72_run04360_04386}
+  - {runs: "4387-4405", file: DCGEO/DCGeomParam_e72_run04387_04405}
+  - {runs: "4406-4412", file: DCGEO/DCGeomParam_e72_run04406_04412}
+  - {runs: "4413-4455", file: DCGEO/DCGeomParam_e72_run04413_04455}
+  - {runs: "4456-4577", file: DCGEO/DCGeomParam_e72_run04456_04577}
+  - {runs: "4578-5000", file: DCGEO/DCGeomParam_e72_run04578_05000}
 DCTDC:
   - {runs: "all", file: DCTDC/DCTdcParam_run03773}
 DCDRFT:

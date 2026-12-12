@@ -9,6 +9,7 @@
   scripts/make-conf.py --runlist out.yml    also write a runmanager RUN: block (run -> conf) for the selected runs
 
 Rules: entries of a key are applied in order; the last entry whose run range contains the run wins.
+An entry {runs: ..., omit: true} leaves the key out of the conf for those runs.
 File paths are written as absolute paths into files/. Every conf starts with a header naming the
 param-e72 git commit (and "dirty" if params.yml/profiles.yml/files have uncommitted changes).
 """
@@ -103,6 +104,8 @@ def main():
                     print(f'run {run}: no entry for {k}'); err += 1
                 continue
             e = res[k]
+            if e.get('omit'):
+                continue
             if 'file' in e:
                 p = os.path.join(FILES, e['file'].format(run=run))
                 if not os.path.exists(p):
