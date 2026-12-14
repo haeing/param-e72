@@ -64,10 +64,17 @@ DCGEO:
   - {runs: "4413-4455", file: DCGEO/DCGeomParam_e72_run04413_04455}
   - {runs: "4456-4577", file: DCGEO/DCGeomParam_e72_run04456_04577}
   - {runs: "4578-5000", file: DCGEO/DCGeomParam_e72_run04578_05000}
-DCTDC:
-  - {runs: "all", file: DCTDC/DCTdcParam_run03773}
-DCDRFT:
+DCTDC:        # one file per run (tpc-calib/beam-tpc-hit make_dctdc_iter2.py): BLC1/BLC2 p0 from K-beam (btof) unbiased residuals,
+              # per-wire structure per beam time + per-run chamber offsets (+ per-run 2025 Nov BLC2b U1 w0-15); runs with < 1000 K
+              # use the beam-time values. K-beam timing reference: pi hits are earlier by TOF (BLC1 ~3.4 ns, BLC2 ~2 ns at 0.735 GeV/c).
+              # Other detectors unchanged from DCTdcParam_run03773. Before: DCTdcParam_run03773 for all runs.
+  - {runs: "all", file: "DCTDC/DCTdcParam_e72_run{run:05d}"}
+DCDRFT:       # per beam time: BLC1/BLC2 XT refit from K-beam (xt_fit2.C) with the per-run DCTDC above; other detectors = run03773.
+              # Before: DCDriftParam_run03773.root for all runs.
   - {runs: "all", file: DCDRFT/DCDriftParam_run03773.root}
+  - {runs: "1916-3500", file: DCDRFT/DCDriftParam_e72_run01916_03044.root}   # 2025 Nov
+  - {runs: "3501-4200", file: DCDRFT/DCDriftParam_e72_run03642_04112.root}   # 2026 Apr
+  - {runs: "4201-5000", file: DCDRFT/DCDriftParam_e72_run04292_05000.root}   # 2026 Nov
 TM:
   - {runs: "all", file: TM/TransferMatrix.param}
 D5:
