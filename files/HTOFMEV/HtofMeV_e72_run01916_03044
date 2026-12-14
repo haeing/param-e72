@@ -1,0 +1,47 @@
+# HTOF dE [MIP] -> MeV per segment (0-origin), runs 1916-3044 (nov2025). Measured with TPC-identified protons
+# (0.3 < p < 0.8 GeV/c, |cos| > 0.8; tpc-calib/htof-trigb/mip-mev.py, mipscale.py): Bethe-Bloch deposit in
+# 1 cm/|cos| polystyrene after the TPC walls of hyptpc (G10 1 mm, Mylar 2 x 50 um), Birks kB = 0.17 mm/MeV (effective, kb-fit.py).
+# MeVPerMIP: pion-equivalent deposit (light / light per MeV of a MIP pion) for signals of 2.5-6 MIP (protons);
+#   the HDPRM MIP is the pion peak, the segments differ by up to +-20 % at 2.5-6 MIP (constant in p).
+#   Deposit of a proton (no quenching): E_p = E (1 + kB dE_p/dx) / (1 + kB 2.05 MeV/cm).
+# Flag 0: measured in this period (>= 2000 protons, fit error < 5 %, pion peak 1 +- 0.1 MIP,
+#   at least half of the 0.1 GeV/c p slices within 10 % of the segment value).
+# Flag 2: value of the nearest period with a measurement x (period value here / there), error 4 %
+#   (rms of transferred vs measured in segments measured in two periods).
+# Flag 1: period value 1.745 (all segments; p-slice spread 0.004): no period has a measurement.
+# Not included: TPC momentum scale (1 % in p ~ 1.5-2 %).
+# Seg  MeVPerMIP  Err  NProton  Flag
+0  1.745  nan  957  1
+1  1.745  nan  1112  1
+2  1.745  nan  1191  1
+3  1.745  nan  1084  1
+4  1.745  nan  2294  1
+5  1.745  nan  1461  1
+6  1.745  nan  2476  1
+7  1.745  nan  3458  1
+8  1.745  nan  2152  1
+9  1.745  nan  1789  1
+10  1.446  0.017  14939  0
+11  1.396  0.006  38258  0
+12  1.311  0.003  58207  0
+13  1.358  0.004  36390  0
+14  1.272  0.003  91873  0
+15  1.298  0.002  120675  0
+16  1.500  0.002  152247  0
+17  1.651  0.001  205058  0
+18  1.724  0.001  255627  0
+19  1.771  0.001  318746  0
+20  1.827  0.001  306271  0
+21  1.926  0.002  245047  0
+22  1.769  0.010  39834  0
+23  1.880  0.007  68009  0
+24  1.703  0.005  107893  0
+25  2.033  0.004  119318  0
+26  1.745  nan  3680  1
+27  1.600  0.030  5029  0
+28  1.745  nan  11720  1
+29  1.745  nan  9748  1
+30  1.745  nan  407  1
+31  1.745  nan  1010  1
+32  1.745  nan  2349  1
+33  1.745  nan  2416  1

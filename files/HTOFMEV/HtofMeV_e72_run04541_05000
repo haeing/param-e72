@@ -1,0 +1,47 @@
+# HTOF dE [MIP] -> MeV per segment (0-origin), runs 4541-5000 (nov2026-04541_05000). Measured with TPC-identified protons
+# (0.3 < p < 0.8 GeV/c, |cos| > 0.8; tpc-calib/htof-trigb/mip-mev.py, mipscale.py): Bethe-Bloch deposit in
+# 1 cm/|cos| polystyrene after the TPC walls of hyptpc (G10 1 mm, Mylar 2 x 50 um), Birks kB = 0.17 mm/MeV (effective, kb-fit.py).
+# MeVPerMIP: pion-equivalent deposit (light / light per MeV of a MIP pion) for signals of 2.5-6 MIP (protons);
+#   the HDPRM MIP is the pion peak, the segments differ by up to +-20 % at 2.5-6 MIP (constant in p).
+#   Deposit of a proton (no quenching): E_p = E (1 + kB dE_p/dx) / (1 + kB 2.05 MeV/cm).
+# Flag 0: measured in this period (>= 2000 protons, fit error < 5 %, pion peak 1 +- 0.1 MIP,
+#   at least half of the 0.1 GeV/c p slices within 10 % of the segment value).
+# Flag 2: value of the nearest period with a measurement x (period value here / there), error 4 %
+#   (rms of transferred vs measured in segments measured in two periods).
+# Flag 1: period value 1.813 (all segments; p-slice spread 0.014): no period has a measurement.
+# Not included: TPC momentum scale (1 % in p ~ 1.5-2 %).
+# Seg  MeVPerMIP  Err  NProton  Flag
+0  1.813  nan  0  1
+1  1.813  nan  0  1
+2  1.813  nan  0  1
+3  1.813  nan  0  1
+4  1.813  nan  0  1
+5  1.813  nan  0  1
+6  1.813  nan  0  1
+7  1.813  nan  0  1
+8  1.813  nan  0  1
+9  1.813  nan  0  1
+10  1.436  0.057  791  2
+11  1.505  0.028  2292  0
+12  1.358  0.010  3511  0
+13  1.493  0.011  2278  0
+14  1.300  0.011  5673  0
+15  1.332  0.010  7829  0
+16  1.552  0.005  10714  0
+17  1.706  0.004  14060  0
+18  1.736  0.004  15957  0
+19  1.860  0.004  21821  0
+20  1.868  0.003  21500  0
+21  1.973  0.006  16422  0
+22  1.836  0.020  2781  0
+23  1.770  0.011  4380  0
+24  1.738  0.018  6776  0
+25  2.032  0.013  8344  0
+26  1.813  nan  0  1
+27  1.662  0.066  0  2
+28  1.813  nan  506  1
+29  1.813  nan  561  1
+30  1.813  nan  0  1
+31  1.813  nan  0  1
+32  1.813  nan  0  1
+33  1.813  nan  0  1

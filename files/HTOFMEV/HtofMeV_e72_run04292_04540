@@ -1,0 +1,47 @@
+# HTOF dE [MIP] -> MeV per segment (0-origin), runs 4292-4540 (nov2026-04292_04540). Measured with TPC-identified protons
+# (0.3 < p < 0.8 GeV/c, |cos| > 0.8; tpc-calib/htof-trigb/mip-mev.py, mipscale.py): Bethe-Bloch deposit in
+# 1 cm/|cos| polystyrene after the TPC walls of hyptpc (G10 1 mm, Mylar 2 x 50 um), Birks kB = 0.17 mm/MeV (effective, kb-fit.py).
+# MeVPerMIP: pion-equivalent deposit (light / light per MeV of a MIP pion) for signals of 2.5-6 MIP (protons);
+#   the HDPRM MIP is the pion peak, the segments differ by up to +-20 % at 2.5-6 MIP (constant in p).
+#   Deposit of a proton (no quenching): E_p = E (1 + kB dE_p/dx) / (1 + kB 2.05 MeV/cm).
+# Flag 0: measured in this period (>= 2000 protons, fit error < 5 %, pion peak 1 +- 0.1 MIP,
+#   at least half of the 0.1 GeV/c p slices within 10 % of the segment value).
+# Flag 2: value of the nearest period with a measurement x (period value here / there), error 4 %
+#   (rms of transferred vs measured in segments measured in two periods).
+# Flag 1: period value 1.754 (all segments; p-slice spread 0.016): no period has a measurement.
+# Not included: TPC momentum scale (1 % in p ~ 1.5-2 %).
+# Seg  MeVPerMIP  Err  NProton  Flag
+0  1.754  nan  0  1
+1  1.754  nan  347  1
+2  1.754  nan  321  1
+3  1.754  nan  319  1
+4  1.754  nan  500  1
+5  1.754  nan  409  1
+6  1.754  nan  774  1
+7  1.754  nan  1062  1
+8  1.754  nan  600  1
+9  1.754  nan  379  1
+10  1.389  0.013  4166  0
+11  1.363  0.011  9940  0
+12  1.336  0.007  12181  0
+13  1.394  0.008  9420  0
+14  1.272  0.004  30430  0
+15  1.270  0.003  42670  0
+16  1.498  0.002  55011  0
+17  1.639  0.002  69425  0
+18  1.702  0.001  77108  0
+19  1.827  0.002  99197  0
+20  1.821  0.002  93313  0
+21  1.922  0.002  72207  0
+22  1.792  0.007  10602  0
+23  1.708  0.008  17019  0
+24  1.593  0.005  23804  0
+25  1.971  0.007  27018  0
+26  1.754  nan  974  1
+27  1.608  0.064  1002  2
+28  1.754  nan  2520  1
+29  1.754  nan  2374  1
+30  1.754  nan  0  1
+31  1.754  nan  302  1
+32  1.754  nan  461  1
+33  1.754  nan  596  1
